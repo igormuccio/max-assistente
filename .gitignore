@@ -4,3 +4,17 @@ data/faiss_metadata.txt
 logs/
 __pycache__/
 data/parent_docstore*
+.env.*
+!.env.example
+.venv/
+venv/
+/tests/fixtures/holdout_suficiencia_v1.json
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.tmp
+*.bak
+*.swp
+*~

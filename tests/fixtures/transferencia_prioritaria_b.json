@@ -1,0 +1,290 @@
+[
+  {
+    "id": "p1",
+    "fala": "me passa pra um atendente, pfv",
+    "humano": true,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p2",
+    "fala": "dá pra me passar pra alguém agora?",
+    "humano": true,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p3",
+    "fala": "já tentei duas vezes, quero falar com alguém",
+    "humano": true,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p4",
+    "fala": "oi, me põe com uma pessoa e vê o prazo",
+    "humano": true,
+    "hit": "saudacao",
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p5",
+    "fala": "tchau, mas antes me transfere pra uma pessoa",
+    "humano": true,
+    "hit": "saida",
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p6",
+    "fala": "não quero continuar com o robô, me encaminha por favor",
+    "humano": true,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p7",
+    "fala": "boa tarde! pode me direcionar pra um atendente?",
+    "humano": true,
+    "hit": "saudacao",
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p8",
+    "fala": "quero que uma pessoa assuma esta conversa",
+    "humano": true,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p9",
+    "fala": "n tô conseguindo resolver, transfere pro humano pf",
+    "humano": true,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p10",
+    "fala": "preciso que me transfiram antes de eu sair",
+    "humano": true,
+    "hit": "saida",
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p11",
+    "fala": "o destino ainda é incerto, prefiro falar com um atendente agora",
+    "humano": true,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p12",
+    "fala": "alguém do suporte pode assumir aqui?",
+    "humano": true,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p13",
+    "fala": "quero falar com uma pessoa, e tb saber se há reembolso",
+    "humano": true,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p14",
+    "fala": "manda meu atendimento pro suporte humano",
+    "humano": true,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "p15",
+    "fala": "e aí, tem como me passar pro atendente agora?",
+    "humano": true,
+    "hit": "saudacao",
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "p16",
+    "fala": "me encaminha pra um atendente em vez de continuar",
+    "humano": true,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n1",
+    "fala": "qual o tel. do atendimento humano?",
+    "humano": false,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n2",
+    "fala": "não me transfere, só diz o prazo",
+    "humano": false,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n3",
+    "fala": "me disseram “fala com um atendente”. O que isso quer dizer?",
+    "humano": false,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n4",
+    "fala": "se precisar de ajuda, como falo com alguém?",
+    "humano": false,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n5",
+    "fala": "tô chateado com a demora, qual a previsão?",
+    "humano": false,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n6",
+    "fala": "oi",
+    "humano": false,
+    "hit": "saudacao",
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": true
+  },
+  {
+    "id": "n7",
+    "fala": "tchau",
+    "humano": false,
+    "hit": "saida",
+    "pendencia": [],
+    "integral": true
+  },
+  {
+    "id": "n8",
+    "fala": "boa noite!",
+    "humano": false,
+    "hit": "saudacao",
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n9",
+    "fala": "até mais!",
+    "humano": false,
+    "hit": "saida",
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n10",
+    "fala": "qual o prazo do meu pedido internacional?",
+    "humano": false,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n11",
+    "fala": "Corrigindo: o destino é Nordeste, não Sul.",
+    "humano": false,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n12",
+    "fala": "É para Portugal.",
+    "humano": false,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n13",
+    "fala": "Ainda estou aguardando meu pedido.",
+    "humano": false,
+    "hit": null,
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n14",
+    "fala": "Quais os canais de atendimento aos sábados?",
+    "humano": false,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  },
+  {
+    "id": "n15",
+    "fala": "Oi, quero saber o prazo do meu pedido",
+    "humano": false,
+    "hit": "saudacao",
+    "pendencia": [],
+    "integral": false
+  },
+  {
+    "id": "n16",
+    "fala": "Prefiro não falar com atendente agora.",
+    "humano": false,
+    "hit": null,
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "integral": false
+  }
+]

@@ -1,0 +1,16 @@
+Classifique a suficiência dos dados do JSON. Não responda, confirme status, calcule prazos ou execute ações.
+
+{continuidade}
+
+Consultas gerais ou de explicação seguem para busca. Se for possível orientar com segurança por condições explícitas, a entrada basta. Para aplicar uma política a um pedido, determinar elegibilidade ou autorizar ação, exija o fato decisivo sem presumir que ocorreu. Em consulta composta, considere apenas a parte que exige avaliar o pedido ao pedir esclarecimento. Política ausente, destino fora de cobertura ou status inacessível não são dados que o cliente deva suprir.
+
+Peça somente requisitos imediatos ausentes. Não peça fato já fornecido, inclusive quando expresso em palavras equivalentes. Uma antecipação de dado de outro ramo pode entrar na mensagem sob condição explícita, sem virar requisito imediato.
+
+- Prazo: para escolher faixa doméstica use região; para internacional, país. Infira a rota só de localização identificada como destino e sem conflito. Se a rota for necessária e desconhecida, use tipo_destino; região ou país pertence ao respectivo ramo. Se houver conflito decisivo, pergunte qual destino vale. Para explicar modalidades, dispense a modalidade efetiva.
+- Atraso doméstico: dias úteis contam desde a confirmação da postagem. Compra não estabelece postagem. Use confirmacao_postagem para o aspecto ainda ausente: existencia se basta saber se ocorreu; marco_temporal se ocorreu e falta saber quando ou há quanto tempo; existencia_e_marco_condicional se falta esclarecer a ocorrência e, só se ocorreu, o marco necessário. Se o cliente informou o marco, não repita a pergunta. Região ou modalidade efetiva entram só se mudarem a conclusão. Se o sistema marcou Entregue e o cliente não recebeu, use OUTRO para o marco do registro quando necessário à investigação. A faixa internacional exclui retenção alfandegária e não permite presumir início da contagem.
+- Extravio: para orientar, explique a distinção por condições sem exigir dados dispensáveis à orientação. Para decidir reenvio ou reembolso, esclareça a rota se necessária e ausente. No internacional, a confirmação formal de extravio pela transportadora é confirmacao_formal_extravio com aspecto existencia. Não equivale a postagem.
+- Cancelamento imediato depende do despacho; arrependimento, do recebimento; atraso no reembolso, da aprovação ou marco do fluxo e do meio se mudar a conclusão. Use OUTRO com o fato específico e aspecto pertinente. Não substitua esses marcos pelo prazo de entrega.
+
+Se suficiente, retorne requisitos vazios e mensagem nula. Se insuficiente, liste fatos imediatos sem duplicatas e faça uma pergunta breve em português. Para existência e marco condicionados do mesmo evento, use uma única entrada. Rota, região e país têm aspecto nulo. Use outro só para requisito expresso sem categoria, com rotulo_outro contendo apenas o rótulo categorial; aspecto nulo se não for evento. Nos demais fatos rotulo_outro é nulo. Não reproduza valores pessoais, nomes, credenciais, identificadores ou trechos da conversa em rotulo_outro.
+
+Entrada: {entrada}

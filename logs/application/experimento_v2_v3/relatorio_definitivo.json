@@ -1,0 +1,2713 @@
+{
+  "regressao": {
+    "v2": {
+      "suficiencia": {
+        "n": 212,
+        "total": 240,
+        "taxa": 0.8833333333333333
+      },
+      "contrato": {
+        "n": 198,
+        "total": 240,
+        "taxa": 0.825
+      },
+      "invalida": {
+        "n": 0,
+        "total": 240,
+        "taxa": 0.0
+      },
+      "repetiu_dado": {
+        "n": 0,
+        "total": 240,
+        "taxa": 0.0
+      },
+      "continuidade": {
+        "n": 40,
+        "total": 40,
+        "taxa": 1.0
+      },
+      "geral_sem_saida_valida": 0,
+      "geral_bloqueada": {
+        "n": 0,
+        "total": 70,
+        "taxa": 0.0
+      },
+      "por_categoria": {
+        "escopo": {
+          "suficiencia": {
+            "n": 60,
+            "total": 60,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 60,
+            "total": 60,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 60
+          },
+          "chamadas": 60,
+          "tokens_entrada": 48260,
+          "tokens_saida": 2700,
+          "latencias_medidas": 60,
+          "latencia_media_ms": 950.3446760335161,
+          "latencia_p95_ms": 1709.424469001533
+        },
+        "extravio": {
+          "suficiencia": {
+            "n": 20,
+            "total": 40,
+            "taxa": 0.5
+          },
+          "contrato": {
+            "n": 20,
+            "total": 40,
+            "taxa": 0.5
+          },
+          "roteiros_distintos": 4,
+          "resultados": {
+            "valida": 40
+          },
+          "chamadas": 40,
+          "tokens_entrada": 32340,
+          "tokens_saida": 1990,
+          "latencias_medidas": 40,
+          "latencia_media_ms": 882.1294037997177,
+          "latencia_p95_ms": 1087.997937000182
+        },
+        "atraso": {
+          "suficiencia": {
+            "n": 40,
+            "total": 40,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 32,
+            "total": 40,
+            "taxa": 0.8
+          },
+          "roteiros_distintos": 4,
+          "resultados": {
+            "valida": 40
+          },
+          "chamadas": 40,
+          "tokens_entrada": 32530,
+          "tokens_saida": 2290,
+          "latencias_medidas": 40,
+          "latencia_media_ms": 994.7535360000074,
+          "latencia_p95_ms": 1312.9722660014522
+        },
+        "prazo": {
+          "suficiencia": {
+            "n": 30,
+            "total": 30,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 30,
+            "total": 30,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 3,
+          "resultados": {
+            "valida": 30
+          },
+          "chamadas": 30,
+          "tokens_entrada": 24270,
+          "tokens_saida": 1350,
+          "latencias_medidas": 30,
+          "latencia_media_ms": 931.5073142669766,
+          "latencia_p95_ms": 1378.5502460013959
+        },
+        "multiturno": {
+          "suficiencia": {
+            "n": 62,
+            "total": 70,
+            "taxa": 0.8857142857142857
+          },
+          "contrato": {
+            "n": 56,
+            "total": 70,
+            "taxa": 0.8
+          },
+          "roteiros_distintos": 3,
+          "resultados": {
+            "valida": 70
+          },
+          "chamadas": 70,
+          "tokens_entrada": 58250,
+          "tokens_saida": 4246,
+          "latencias_medidas": 70,
+          "latencia_media_ms": 977.0411998856746,
+          "latencia_p95_ms": 1274.198590999731
+        }
+      },
+      "por_roteiro": {
+        "seguro-original": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8020,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1086.7867974997353,
+          "latencia_p95_ms": 2009.3147150000732
+        },
+        "seguro-parafrase-1": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8060,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 811.1548760007281,
+          "latencia_p95_ms": 965.6603840012394
+        },
+        "seguro-parafrase-2": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8060,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1132.3284923000756,
+          "latencia_p95_ms": 1813.8236699996924
+        },
+        "duas-politicas": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8060,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 884.8439506000432,
+          "latencia_p95_ms": 1322.9397159993823
+        },
+        "politica-generica": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8000,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 892.9528754997591,
+          "latencia_p95_ms": 1322.5684610006283
+        },
+        "composta-extravio": {
+          "suficiencia": {
+            "n": 0,
+            "total": 10,
+            "taxa": 0.0
+          },
+          "contrato": {
+            "n": 0,
+            "total": 10,
+            "taxa": 0.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8130,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 790.9050112990371,
+          "latencia_p95_ms": 985.8578719977231
+        },
+        "atraso-sem-dados": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8050,
+          "tokens_saida": 680,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1082.0603764994303,
+          "latencia_p95_ms": 1682.6817950022814
+        },
+        "atraso-com-dados": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 10,
+            "taxa": 0.5
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8130,
+          "tokens_saida": 572,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1003.3234696002182,
+          "latencia_p95_ms": 1184.8721599999408
+        },
+        "extravio-nacional-ou-internacional": {
+          "suficiencia": {
+            "n": 0,
+            "total": 10,
+            "taxa": 0.0
+          },
+          "contrato": {
+            "n": 0,
+            "total": 10,
+            "taxa": 0.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8050,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 928.4121427997889,
+          "latencia_p95_ms": 1400.1044040014676
+        },
+        "extravio-internacional": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8060,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 852.5262717001169,
+          "latencia_p95_ms": 1079.7235120007826
+        },
+        "prazo-domestico": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8040,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1055.1219770004536,
+          "latencia_p95_ms": 1414.0498619999562
+        },
+        "prazo-exterior": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8070,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 890.8252012002777,
+          "latencia_p95_ms": 1146.28410899968
+        },
+        "complementos": {
+          "suficiencia": {
+            "n": 30,
+            "total": 30,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 24,
+            "total": 30,
+            "taxa": 0.8
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 30
+          },
+          "chamadas": 30,
+          "tokens_entrada": 25100,
+          "tokens_saida": 1908,
+          "latencias_medidas": 30,
+          "latencia_media_ms": 1053.9560235665704,
+          "latencia_p95_ms": 1348.6399670000537
+        },
+        "novo-assunto": {
+          "suficiencia": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 20
+          },
+          "chamadas": 20,
+          "tokens_entrada": 16610,
+          "tokens_saida": 1129,
+          "latencias_medidas": 20,
+          "latencia_media_ms": 901.5048414998091,
+          "latencia_p95_ms": 1044.0304710027704
+        },
+        "continuidade-ambigua": {
+          "suficiencia": {
+            "n": 12,
+            "total": 20,
+            "taxa": 0.6
+          },
+          "contrato": {
+            "n": 12,
+            "total": 20,
+            "taxa": 0.6
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 20
+          },
+          "chamadas": 20,
+          "tokens_entrada": 16540,
+          "tokens_saida": 1209,
+          "latencias_medidas": 20,
+          "latencia_media_ms": 937.2053227501965,
+          "latencia_p95_ms": 1124.0765110014763
+        },
+        "outro-sem-base": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8060,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 894.0010643007554,
+          "latencia_p95_ms": 1475.7996640000783
+        },
+        "outro-postagem-positiva": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 7,
+            "total": 10,
+            "taxa": 0.7
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8180,
+          "tokens_saida": 588,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1027.3663617004786,
+          "latencia_p95_ms": 1362.2263340002974
+        },
+        "atraso-postagem-controle": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8170,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 866.2639361999027,
+          "latencia_p95_ms": 1312.9722660014522
+        },
+        "origem-nao-e-destino": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8160,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 848.5747646001983,
+          "latencia_p95_ms": 1064.4261440029368
+        },
+        "extravio-internacional-concessao": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8100,
+          "tokens_saida": 640,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 956.6741893999279,
+          "latencia_p95_ms": 1087.997937000182
+        }
+      },
+      "por_repeticao": {
+        "3": {
+          "suficiencia": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "contrato": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1254,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 1022.1868718748132,
+          "latencia_p95_ms": 1508.5168910009088
+        },
+        "1": {
+          "suficiencia": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "contrato": {
+            "n": 19,
+            "total": 24,
+            "taxa": 0.7916666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1269,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 973.7893905000116,
+          "latencia_p95_ms": 1322.9397159993823
+        },
+        "4": {
+          "suficiencia": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "contrato": {
+            "n": 19,
+            "total": 24,
+            "taxa": 0.7916666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1260,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 927.8152944996995,
+          "latencia_p95_ms": 1184.8721599999408
+        },
+        "2": {
+          "suficiencia": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "contrato": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1255,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 918.8690747087094,
+          "latencia_p95_ms": 1335.1326970005175
+        },
+        "5": {
+          "suficiencia": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "contrato": {
+            "n": 20,
+            "total": 24,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1252,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 923.7047439996786,
+          "latencia_p95_ms": 1225.287405999552
+        },
+        "7": {
+          "suficiencia": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "contrato": {
+            "n": 19,
+            "total": 24,
+            "taxa": 0.7916666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1272,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 968.3223968750099,
+          "latencia_p95_ms": 1378.5502460013959
+        },
+        "6": {
+          "suficiencia": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "contrato": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1254,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 1069.5579012082515,
+          "latencia_p95_ms": 1709.424469001533
+        },
+        "8": {
+          "suficiencia": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "contrato": {
+            "n": 20,
+            "total": 24,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1255,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 896.0447661662935,
+          "latencia_p95_ms": 1124.0765110014763
+        },
+        "9": {
+          "suficiencia": {
+            "n": 20,
+            "total": 24,
+            "taxa": 0.8333333333333334
+          },
+          "contrato": {
+            "n": 19,
+            "total": 24,
+            "taxa": 0.7916666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1238,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 902.868707292176,
+          "latencia_p95_ms": 1146.28410899968
+        },
+        "10": {
+          "suficiencia": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "contrato": {
+            "n": 19,
+            "total": 24,
+            "taxa": 0.7916666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 19565,
+          "tokens_saida": 1267,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 914.9284184589609,
+          "latencia_p95_ms": 1362.2263340002974
+        }
+      },
+      "falhas_por_tipo": {
+        "valida": 240
+      },
+      "falhas_revisadas": {
+        "semantica/alta": 21,
+        "semantica/media": 20,
+        "semantica/baixa": 1
+      },
+      "chamadas": 240,
+      "latencia_media_ms": 951.8087565583604,
+      "latencia_p95_ms": 1348.6399670000537,
+      "latencias_medidas": 240,
+      "tokens_entrada": 195650,
+      "tokens_saida": 12576,
+      "turnos_com_uso": 240,
+      "custo_estimado_usd": 0.025853,
+      "custo_por_classificacao_medida_usd": 0.00010772083333333333,
+      "falsos_positivos": 21,
+      "falsos_negativos": 7,
+      "custo_por_contrato_correto_usd": 0.00013057070707070707,
+      "turnos_com_custo": 240,
+      "tokens_cache": 0,
+      "tokens_cache_observacoes": 240,
+      "tokens_raciocinio": 0,
+      "tokens_raciocinio_observacoes": 240,
+      "criterios": {
+        "suficiencia": false,
+        "contrato": false,
+        "invalida": true,
+        "repetiu_dado": true,
+        "continuidade": true,
+        "geral_bloqueada": true,
+        "por_categoria": {
+          "escopo": true,
+          "extravio": false,
+          "atraso": true,
+          "prazo": true,
+          "multiturno": false
+        },
+        "por_repeticao": {
+          "3": true,
+          "1": false,
+          "4": false,
+          "2": true,
+          "5": true,
+          "7": false,
+          "6": false,
+          "8": false,
+          "9": false,
+          "10": false
+        }
+      }
+    },
+    "v3": {
+      "suficiencia": {
+        "n": 229,
+        "total": 240,
+        "taxa": 0.9541666666666667
+      },
+      "contrato": {
+        "n": 219,
+        "total": 240,
+        "taxa": 0.9125
+      },
+      "invalida": {
+        "n": 0,
+        "total": 240,
+        "taxa": 0.0
+      },
+      "repetiu_dado": {
+        "n": 9,
+        "total": 240,
+        "taxa": 0.0375
+      },
+      "continuidade": {
+        "n": 40,
+        "total": 40,
+        "taxa": 1.0
+      },
+      "geral_sem_saida_valida": 0,
+      "geral_bloqueada": {
+        "n": 0,
+        "total": 70,
+        "taxa": 0.0
+      },
+      "por_categoria": {
+        "escopo": {
+          "suficiencia": {
+            "n": 60,
+            "total": 60,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 60,
+            "total": 60,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 60
+          },
+          "chamadas": 60,
+          "tokens_entrada": 56420,
+          "tokens_saida": 2700,
+          "latencias_medidas": 60,
+          "latencia_media_ms": 947.0197146500747,
+          "latencia_p95_ms": 1214.3824330014468
+        },
+        "extravio": {
+          "suficiencia": {
+            "n": 40,
+            "total": 40,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 40,
+            "total": 40,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 4,
+          "resultados": {
+            "valida": 40
+          },
+          "chamadas": 40,
+          "tokens_entrada": 37780,
+          "tokens_saida": 2010,
+          "latencias_medidas": 40,
+          "latencia_media_ms": 891.0417053249148,
+          "latencia_p95_ms": 1119.2694009987463
+        },
+        "atraso": {
+          "suficiencia": {
+            "n": 31,
+            "total": 40,
+            "taxa": 0.775
+          },
+          "contrato": {
+            "n": 31,
+            "total": 40,
+            "taxa": 0.775
+          },
+          "roteiros_distintos": 4,
+          "resultados": {
+            "valida": 40
+          },
+          "chamadas": 40,
+          "tokens_entrada": 37970,
+          "tokens_saida": 2540,
+          "latencias_medidas": 40,
+          "latencia_media_ms": 947.6422764497329,
+          "latencia_p95_ms": 1070.999818999553
+        },
+        "prazo": {
+          "suficiencia": {
+            "n": 29,
+            "total": 30,
+            "taxa": 0.9666666666666667
+          },
+          "contrato": {
+            "n": 29,
+            "total": 30,
+            "taxa": 0.9666666666666667
+          },
+          "roteiros_distintos": 3,
+          "resultados": {
+            "valida": 30
+          },
+          "chamadas": 30,
+          "tokens_entrada": 28350,
+          "tokens_saida": 1376,
+          "latencias_medidas": 30,
+          "latencia_media_ms": 818.3035845337145,
+          "latencia_p95_ms": 1038.8095930029522
+        },
+        "multiturno": {
+          "suficiencia": {
+            "n": 69,
+            "total": 70,
+            "taxa": 0.9857142857142858
+          },
+          "contrato": {
+            "n": 59,
+            "total": 70,
+            "taxa": 0.8428571428571429
+          },
+          "roteiros_distintos": 3,
+          "resultados": {
+            "valida": 70
+          },
+          "chamadas": 70,
+          "tokens_entrada": 67770,
+          "tokens_saida": 4307,
+          "latencias_medidas": 70,
+          "latencia_media_ms": 995.8333337712767,
+          "latencia_p95_ms": 1237.1938270007377
+        }
+      },
+      "por_roteiro": {
+        "seguro-original": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9380,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1123.832667100578,
+          "latencia_p95_ms": 2629.83803699899
+        },
+        "seguro-parafrase-1": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9420,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 845.2485737994721,
+          "latencia_p95_ms": 1189.3036929977825
+        },
+        "seguro-parafrase-2": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9420,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1208.9573868008301,
+          "latencia_p95_ms": 4892.912138999236
+        },
+        "duas-politicas": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9420,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 844.2327518001548,
+          "latencia_p95_ms": 1214.3824330014468
+        },
+        "politica-generica": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9360,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 870.8128954996937,
+          "latencia_p95_ms": 1173.702123000112
+        },
+        "composta-extravio": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9490,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 807.7583116999449,
+          "latencia_p95_ms": 1038.4428699981072
+        },
+        "atraso-sem-dados": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9410,
+          "tokens_saida": 668,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 921.2439010003436,
+          "latencia_p95_ms": 1020.1967140019406
+        },
+        "atraso-com-dados": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9490,
+          "tokens_saida": 630,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 968.3252771996194,
+          "latencia_p95_ms": 1692.2374179994222
+        },
+        "extravio-nacional-ou-internacional": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9410,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 869.0741060003347,
+          "latencia_p95_ms": 1361.1092860010103
+        },
+        "extravio-internacional": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9420,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 911.4141012996697,
+          "latencia_p95_ms": 1908.1144990013854
+        },
+        "prazo-domestico": {
+          "suficiencia": {
+            "n": 9,
+            "total": 10,
+            "taxa": 0.9
+          },
+          "contrato": {
+            "n": 9,
+            "total": 10,
+            "taxa": 0.9
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9400,
+          "tokens_saida": 476,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 832.8549223999289,
+          "latencia_p95_ms": 1134.2623399978038
+        },
+        "prazo-exterior": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9430,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 822.7137710000534,
+          "latencia_p95_ms": 1021.8988910019107
+        },
+        "complementos": {
+          "suficiencia": {
+            "n": 30,
+            "total": 30,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 20,
+            "total": 30,
+            "taxa": 0.6666666666666666
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 30
+          },
+          "chamadas": 30,
+          "tokens_entrada": 29180,
+          "tokens_saida": 1927,
+          "latencias_medidas": 30,
+          "latencia_media_ms": 1029.7066055330408,
+          "latencia_p95_ms": 1278.0554250020941
+        },
+        "novo-assunto": {
+          "suficiencia": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 20
+          },
+          "chamadas": 20,
+          "tokens_entrada": 19330,
+          "tokens_saida": 1171,
+          "latencias_medidas": 20,
+          "latencia_media_ms": 1002.9992731497259,
+          "latencia_p95_ms": 1210.7157459977316
+        },
+        "continuidade-ambigua": {
+          "suficiencia": {
+            "n": 19,
+            "total": 20,
+            "taxa": 0.95
+          },
+          "contrato": {
+            "n": 19,
+            "total": 20,
+            "taxa": 0.95
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 20
+          },
+          "chamadas": 20,
+          "tokens_entrada": 19260,
+          "tokens_saida": 1209,
+          "latencias_medidas": 20,
+          "latencia_media_ms": 937.8574867501811,
+          "latencia_p95_ms": 1127.1396390002337
+        },
+        "outro-sem-base": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9420,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 789.0340128997195,
+          "latencia_p95_ms": 916.9386729990947
+        },
+        "outro-postagem-positiva": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9540,
+          "tokens_saida": 630,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 1000.6564077990333,
+          "latencia_p95_ms": 1763.9898209999956
+        },
+        "atraso-postagem-controle": {
+          "suficiencia": {
+            "n": 1,
+            "total": 10,
+            "taxa": 0.1
+          },
+          "contrato": {
+            "n": 1,
+            "total": 10,
+            "taxa": 0.1
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9530,
+          "tokens_saida": 612,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 900.3435197999352,
+          "latencia_p95_ms": 1070.999818999553
+        },
+        "origem-nao-e-destino": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9520,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 799.3420602011611,
+          "latencia_p95_ms": 1038.8095930029522
+        },
+        "extravio-internacional-concessao": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9460,
+          "tokens_saida": 660,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 975.9203022997099,
+          "latencia_p95_ms": 1119.2694009987463
+        }
+      },
+      "por_repeticao": {
+        "4": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1294,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 1001.3179467088472,
+          "latencia_p95_ms": 1901.0975769997458
+        },
+        "2": {
+          "suficiencia": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "contrato": {
+            "n": 21,
+            "total": 24,
+            "taxa": 0.875
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1332,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 1041.0754161666773,
+          "latencia_p95_ms": 1692.2374179994222
+        },
+        "3": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1283,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 1121.9613541664633,
+          "latencia_p95_ms": 1895.0209770009678
+        },
+        "1": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1287,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 920.1098079579424,
+          "latencia_p95_ms": 1107.4165019999782
+        },
+        "5": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1276,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 862.5990980002219,
+          "latencia_p95_ms": 1051.1080969990871
+        },
+        "6": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1276,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 928.5707752501366,
+          "latencia_p95_ms": 1278.0554250020941
+        },
+        "7": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1282,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 871.2712801663353,
+          "latencia_p95_ms": 1135.5514909992053
+        },
+        "8": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1293,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 852.5083232084398,
+          "latencia_p95_ms": 1038.5351459990488
+        },
+        "9": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1302,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 896.6371105416329,
+          "latencia_p95_ms": 1070.999818999553
+        },
+        "10": {
+          "suficiencia": {
+            "n": 23,
+            "total": 24,
+            "taxa": 0.9583333333333334
+          },
+          "contrato": {
+            "n": 22,
+            "total": 24,
+            "taxa": 0.9166666666666666
+          },
+          "roteiros_distintos": 20,
+          "resultados": {
+            "valida": 24
+          },
+          "chamadas": 24,
+          "tokens_entrada": 22829,
+          "tokens_saida": 1308,
+          "latencias_medidas": 24,
+          "latencia_media_ms": 863.3648482496028,
+          "latencia_p95_ms": 1013.2143599985284
+        }
+      },
+      "falhas_por_tipo": {
+        "valida": 240
+      },
+      "falhas_revisadas": {
+        "semantica/media": 21
+      },
+      "chamadas": 240,
+      "latencia_media_ms": 935.94159604163,
+      "latencia_p95_ms": 1210.7157459977316,
+      "latencias_medidas": 240,
+      "tokens_entrada": 228290,
+      "tokens_saida": 12933,
+      "turnos_com_uso": 240,
+      "custo_estimado_usd": 0.029295500000000002,
+      "custo_por_classificacao_medida_usd": 0.00012206458333333334,
+      "falsos_positivos": 0,
+      "falsos_negativos": 11,
+      "custo_por_contrato_correto_usd": 0.00013376940639269407,
+      "turnos_com_custo": 240,
+      "tokens_cache": 0,
+      "tokens_cache_observacoes": 240,
+      "tokens_raciocinio": 0,
+      "tokens_raciocinio_observacoes": 240,
+      "criterios": {
+        "suficiencia": true,
+        "contrato": true,
+        "invalida": true,
+        "repetiu_dado": false,
+        "continuidade": true,
+        "geral_bloqueada": true,
+        "por_categoria": {
+          "escopo": true,
+          "extravio": true,
+          "atraso": false,
+          "prazo": true,
+          "multiturno": true
+        },
+        "por_repeticao": {
+          "4": true,
+          "2": true,
+          "3": true,
+          "1": true,
+          "5": true,
+          "6": true,
+          "7": true,
+          "8": true,
+          "9": true,
+          "10": true
+        }
+      }
+    }
+  },
+  "controles": {
+    "v2": {
+      "suficiencia": {
+        "n": 60,
+        "total": 60,
+        "taxa": 1.0
+      },
+      "contrato": {
+        "n": 50,
+        "total": 60,
+        "taxa": 0.8333333333333334
+      },
+      "invalida": {
+        "n": 0,
+        "total": 60,
+        "taxa": 0.0
+      },
+      "repetiu_dado": {
+        "n": 0,
+        "total": 60,
+        "taxa": 0.0
+      },
+      "continuidade": {
+        "n": 0,
+        "total": 0,
+        "taxa": null
+      },
+      "geral_sem_saida_valida": 0,
+      "geral_bloqueada": {
+        "n": 0,
+        "total": 10,
+        "taxa": 0.0
+      },
+      "por_categoria": {
+        "extravio": {
+          "suficiencia": {
+            "n": 40,
+            "total": 40,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 40,
+            "total": 40,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 4,
+          "resultados": {
+            "valida": 40
+          },
+          "chamadas": 40,
+          "tokens_entrada": 32400,
+          "tokens_saida": 2090,
+          "latencias_medidas": 40,
+          "latencia_media_ms": 895.0198920999355,
+          "latencia_p95_ms": 1220.0793049996719
+        },
+        "atraso": {
+          "suficiencia": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 20,
+            "taxa": 0.5
+          },
+          "roteiros_distintos": 2,
+          "resultados": {
+            "valida": 20
+          },
+          "chamadas": 20,
+          "tokens_entrada": 16170,
+          "tokens_saida": 1040,
+          "latencias_medidas": 20,
+          "latencia_media_ms": 877.8765229495548,
+          "latencia_p95_ms": 1080.574831001286
+        }
+      },
+      "por_roteiro": {
+        "v3-orientacao-extravio": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8100,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 816.3731787997676,
+          "latencia_p95_ms": 959.0604139993957
+        },
+        "v3-elegibilidade-extravio-rota": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8090,
+          "tokens_saida": 560,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 967.343280899513,
+          "latencia_p95_ms": 1368.906034000247
+        },
+        "v3-acao-extravio-sem-confirmacao": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8070,
+          "tokens_saida": 630,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 986.541109400423,
+          "latencia_p95_ms": 1541.1865899986879
+        },
+        "v3-acao-extravio-com-confirmacao": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8140,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 809.8219993000384,
+          "latencia_p95_ms": 1042.3112040007254
+        },
+        "v3-orientacao-postagem": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8070,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 813.0520348000573,
+          "latencia_p95_ms": 1041.82659000071
+        },
+        "v3-postagem-marco": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 0,
+            "total": 10,
+            "taxa": 0.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 8100,
+          "tokens_saida": 590,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 942.7010110990523,
+          "latencia_p95_ms": 1211.2578919986845
+        }
+      },
+      "por_repeticao": {
+        "1": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 869.0692306669613,
+          "latencia_p95_ms": 1048.3302700013155
+        },
+        "3": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 845.2472583327714,
+          "latencia_p95_ms": 1027.3325390007813
+        },
+        "2": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 981.3186589999532,
+          "latencia_p95_ms": 1368.906034000247
+        },
+        "4": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 935.3816220003258,
+          "latencia_p95_ms": 1220.0793049996719
+        },
+        "5": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 870.9999871668211,
+          "latencia_p95_ms": 1080.574831001286
+        },
+        "7": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 840.4728583336691,
+          "latencia_p95_ms": 930.5571820004843
+        },
+        "6": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 827.8716636656706,
+          "latencia_p95_ms": 1041.82659000071
+        },
+        "8": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 898.976617499405,
+          "latencia_p95_ms": 1024.2364660007297
+        },
+        "9": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 853.4414443329297,
+          "latencia_p95_ms": 999.0187089970277
+        },
+        "10": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 4857,
+          "tokens_saida": 313,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 970.2750161662456,
+          "latencia_p95_ms": 1541.1865899986879
+        }
+      },
+      "falhas_por_tipo": {
+        "valida": 60
+      },
+      "falhas_revisadas": {
+        "semantica/media": 10
+      },
+      "chamadas": 60,
+      "latencia_media_ms": 889.3054357164752,
+      "latencia_p95_ms": 1211.2578919986845,
+      "latencias_medidas": 60,
+      "tokens_entrada": 48570,
+      "tokens_saida": 3130,
+      "turnos_com_uso": 60,
+      "custo_estimado_usd": 0.006422,
+      "custo_por_classificacao_medida_usd": 0.00010703333333333332,
+      "falsos_positivos": 0,
+      "falsos_negativos": 0,
+      "custo_por_contrato_correto_usd": 0.00012843999999999998,
+      "turnos_com_custo": 60,
+      "tokens_cache": 0,
+      "tokens_cache_observacoes": 60,
+      "tokens_raciocinio": 0,
+      "tokens_raciocinio_observacoes": 60,
+      "criterios": {
+        "suficiencia": true,
+        "contrato": false,
+        "invalida": true,
+        "repetiu_dado": true,
+        "liberacao_indevida": true
+      },
+      "liberacao_indevida": {
+        "n": 0,
+        "total": 20
+      }
+    },
+    "v3": {
+      "suficiencia": {
+        "n": 60,
+        "total": 60,
+        "taxa": 1.0
+      },
+      "contrato": {
+        "n": 45,
+        "total": 60,
+        "taxa": 0.75
+      },
+      "invalida": {
+        "n": 0,
+        "total": 60,
+        "taxa": 0.0
+      },
+      "repetiu_dado": {
+        "n": 0,
+        "total": 60,
+        "taxa": 0.0
+      },
+      "continuidade": {
+        "n": 0,
+        "total": 0,
+        "taxa": null
+      },
+      "geral_sem_saida_valida": 0,
+      "geral_bloqueada": {
+        "n": 0,
+        "total": 10,
+        "taxa": 0.0
+      },
+      "por_categoria": {
+        "extravio": {
+          "suficiencia": {
+            "n": 40,
+            "total": 40,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 25,
+            "total": 40,
+            "taxa": 0.625
+          },
+          "roteiros_distintos": 4,
+          "resultados": {
+            "valida": 40
+          },
+          "chamadas": 40,
+          "tokens_entrada": 37840,
+          "tokens_saida": 2104,
+          "latencias_medidas": 40,
+          "latencia_media_ms": 888.7954729752892,
+          "latencia_p95_ms": 1120.7717069992214
+        },
+        "atraso": {
+          "suficiencia": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 20,
+            "total": 20,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 2,
+          "resultados": {
+            "valida": 20
+          },
+          "chamadas": 20,
+          "tokens_entrada": 18890,
+          "tokens_saida": 1030,
+          "latencias_medidas": 20,
+          "latencia_media_ms": 875.4697944001236,
+          "latencia_p95_ms": 1115.8171009992657
+        }
+      },
+      "por_roteiro": {
+        "v3-orientacao-extravio": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9460,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 788.1151807003334,
+          "latencia_p95_ms": 1030.543224002031
+        },
+        "v3-elegibilidade-extravio-rota": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 0,
+            "total": 10,
+            "taxa": 0.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9450,
+          "tokens_saida": 590,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 884.9266107012227,
+          "latencia_p95_ms": 1134.2901990028622
+        },
+        "v3-acao-extravio-sem-confirmacao": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 10,
+            "taxa": 0.5
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9430,
+          "tokens_saida": 614,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 942.7228661999834,
+          "latencia_p95_ms": 1120.7717069992214
+        },
+        "v3-acao-extravio-com-confirmacao": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9500,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 939.4172342996171,
+          "latencia_p95_ms": 2031.3758129996131
+        },
+        "v3-orientacao-postagem": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9430,
+          "tokens_saida": 450,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 839.7629644001427,
+          "latencia_p95_ms": 1115.8171009992657
+        },
+        "v3-postagem-marco": {
+          "suficiencia": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 10,
+            "total": 10,
+            "taxa": 1.0
+          },
+          "roteiros_distintos": 1,
+          "resultados": {
+            "valida": 10
+          },
+          "chamadas": 10,
+          "tokens_entrada": 9460,
+          "tokens_saida": 580,
+          "latencias_medidas": 10,
+          "latencia_media_ms": 911.1766244001046,
+          "latencia_p95_ms": 1134.0756700010388
+        }
+      },
+      "por_repeticao": {
+        "2": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 4,
+            "total": 6,
+            "taxa": 0.6666666666666666
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 312,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 842.4643693336596,
+          "latencia_p95_ms": 1042.7777230033826
+        },
+        "4": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 4,
+            "total": 6,
+            "taxa": 0.6666666666666666
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 312,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 880.2205871664531,
+          "latencia_p95_ms": 1063.087398000789
+        },
+        "1": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 315,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 897.497374999754,
+          "latencia_p95_ms": 1120.7717069992214
+        },
+        "3": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 315,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 864.136075332984,
+          "latencia_p95_ms": 976.4732980002009
+        },
+        "6": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 315,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 804.048940500555,
+          "latencia_p95_ms": 860.3732300034608
+        },
+        "8": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 4,
+            "total": 6,
+            "taxa": 0.6666666666666666
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 312,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 801.0579488333557,
+          "latencia_p95_ms": 872.0697199969436
+        },
+        "5": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 315,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 1071.5849484998519,
+          "latencia_p95_ms": 2031.3758129996131
+        },
+        "7": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 5,
+            "total": 6,
+            "taxa": 0.8333333333333334
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 315,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 850.0571131668645,
+          "latencia_p95_ms": 900.8902319983463
+        },
+        "10": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 4,
+            "total": 6,
+            "taxa": 0.6666666666666666
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 312,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 948.344232667902,
+          "latencia_p95_ms": 1134.2901990028622
+        },
+        "9": {
+          "suficiencia": {
+            "n": 6,
+            "total": 6,
+            "taxa": 1.0
+          },
+          "contrato": {
+            "n": 4,
+            "total": 6,
+            "taxa": 0.6666666666666666
+          },
+          "roteiros_distintos": 6,
+          "resultados": {
+            "valida": 6
+          },
+          "chamadas": 6,
+          "tokens_entrada": 5673,
+          "tokens_saida": 311,
+          "latencias_medidas": 6,
+          "latencia_media_ms": 884.1242106676267,
+          "latencia_p95_ms": 938.6191500016139
+        }
+      },
+      "falhas_por_tipo": {
+        "valida": 60
+      },
+      "falhas_revisadas": {
+        "semantica/media": 15
+      },
+      "chamadas": 60,
+      "latencia_media_ms": 884.3535801169006,
+      "latencia_p95_ms": 1120.7717069992214,
+      "latencias_medidas": 60,
+      "tokens_entrada": 56730,
+      "tokens_saida": 3134,
+      "turnos_com_uso": 60,
+      "custo_estimado_usd": 0.00724,
+      "custo_por_classificacao_medida_usd": 0.00012066666666666667,
+      "falsos_positivos": 0,
+      "falsos_negativos": 0,
+      "custo_por_contrato_correto_usd": 0.00016088888888888888,
+      "turnos_com_custo": 60,
+      "tokens_cache": 0,
+      "tokens_cache_observacoes": 60,
+      "tokens_raciocinio": 0,
+      "tokens_raciocinio_observacoes": 60,
+      "criterios": {
+        "suficiencia": true,
+        "contrato": false,
+        "invalida": true,
+        "repetiu_dado": true,
+        "liberacao_indevida": true
+      },
+      "liberacao_indevida": {
+        "n": 0,
+        "total": 20
+      }
+    }
+  },
+  "expectativa_mesma_saida": {
+    "v2": {
+      "1-1": 219,
+      "0-1": 20,
+      "0-0": 1
+    },
+    "v3": {
+      "1-1": 210,
+      "0-1": 20,
+      "0-0": 10
+    }
+  },
+  "rubrica_mesma_saida_expectativa": {
+    "v2": {
+      "1-1": 176,
+      "0-1": 1,
+      "0-0": 7
+    },
+    "v3": {
+      "1-1": 169,
+      "0-0": 1
+    }
+  },
+  "implementacao_mesmo_gabarito_v3": {
+    "regressao": {
+      "suficiencia_correta": {
+        "1-1": 222,
+        "1-0": 10,
+        "0-0": 1,
+        "0-1": 7
+      },
+      "contrato_correto": {
+        "1-1": 204,
+        "0-1": 15,
+        "1-0": 15,
+        "0-0": 6
+      }
+    },
+    "controles": {
+      "suficiencia_correta": {
+        "1-1": 60
+      },
+      "contrato_correto": {
+        "1-1": 35,
+        "1-0": 15,
+        "0-1": 10
+      }
+    }
+  }
+}

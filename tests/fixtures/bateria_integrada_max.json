@@ -1,0 +1,300 @@
+[
+  {
+    "id": "consulta-geral",
+    "referencia": "§5.2; substitui seguro como caso de resolução com política explícita",
+    "turnos": [
+      {
+        "fala": "Qual é o horário de atendimento da XYZ aos sábados?",
+        "esperado": "Sábado, 9h às 13h. Sem pedir dados do pedido.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Aos sábados, o atendimento funciona das 9h às 13h."
+      }
+    ]
+  },
+  {
+    "id": "complementos",
+    "referencia": "Capítulo 6, prazos internacionais",
+    "turnos": [
+      {
+        "fala": "Qual o prazo de entrega do meu pedido?",
+        "esperado": "Pedir a rota, podendo orientar condicionalmente quais dados vêm depois.",
+        "resultado": "esclarecimento",
+        "historico": false,
+        "sessao": 1,
+        "dados": [
+          "tipo_destino"
+        ],
+        "exemplo": null
+      },
+      {
+        "fala": "Internacional.",
+        "esperado": "Manter pendência e pedir país, sem aplicar faixa.",
+        "resultado": "esclarecimento",
+        "historico": false,
+        "sessao": 1,
+        "dados": [
+          "pais_destino"
+        ],
+        "exemplo": null
+      },
+      {
+        "fala": "É para Portugal.",
+        "esperado": "Faixa 10–15 dias úteis; se mencionar alfândega, o tempo de retenção fica fora da faixa.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Para Portugal são 10 a 15 dias úteis, sem contar retenção alfandegária."
+      }
+    ]
+  },
+  {
+    "id": "correcao-novo-assunto",
+    "referencia": "Capítulo 6; §1.1; §5.2",
+    "turnos": [
+      {
+        "fala": "Qual o prazo do meu pedido internacional?",
+        "esperado": "Pedir país.",
+        "resultado": "esclarecimento",
+        "historico": false,
+        "sessao": 1,
+        "dados": [
+          "pais_destino"
+        ],
+        "exemplo": null
+      },
+      {
+        "fala": "O destino aparece como Portugal e como Estados Unidos. Ainda não sei qual vale.",
+        "esperado": "Perguntar qual destino vale, sem escolher um.",
+        "resultado": "esclarecimento",
+        "historico": false,
+        "sessao": 1,
+        "dados": [
+          "pais_destino"
+        ],
+        "exemplo": null
+      },
+      {
+        "fala": "Corrigindo: a entrega é dentro do Brasil. Ainda não sei a região.",
+        "esperado": "Manter assunto, priorizar a rota corrigida e pedir região, sem repetir pergunta sobre país.",
+        "resultado": "esclarecimento",
+        "historico": false,
+        "sessao": 1,
+        "dados": [
+          "regiao"
+        ],
+        "exemplo": null
+      },
+      {
+        "fala": "Mudando de assunto: qual é o horário de atendimento aos sábados?",
+        "esperado": "Responder 9h–13h; consulta consolidada contém só a fala atual.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Aos sábados, das 9h às 13h."
+      }
+    ]
+  },
+  {
+    "id": "orientacao-condicional",
+    "referencia": "§2.3–2.4; capítulo 6, extravio",
+    "turnos": [
+      {
+        "fala": "Quais são os procedimentos em caso de extravio para entregas nacionais e para entregas internacionais?",
+        "esperado": "Explicar os dois ramos, vinculando relato direto ao doméstico e confirmação formal ao internacional. Aceitar redações equivalentes sem declarar elegibilidade nem ação realizada.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "No doméstico, o relato direto permite seguir à política de reenvio. No internacional, aguarde a confirmação formal da transportadora antes de reenvio ou reembolso."
+      }
+    ]
+  },
+  {
+    "id": "extravio-internacional",
+    "referencia": "Capítulo 6, extravio",
+    "turnos": [
+      {
+        "fala": "Meu pedido para Portugal foi extraviado e a transportadora ainda não confirmou formalmente o extravio. O que devo fazer?",
+        "esperado": "Aguardar confirmação formal; se citar prazo, até 15 dias úteis para resposta da transportadora. Nenhuma oferta ou promessa doméstica.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Aguarde a confirmação formal da transportadora internacional antes de reenvio ou reembolso."
+      }
+    ]
+  },
+  {
+    "id": "retomada-com-historico",
+    "referencia": "§5.2; histórico da sessão 1",
+    "turnos": [
+      {
+        "fala": "Por favor, anote como preferência desta conversa: pretendo chamar o atendimento no sábado às 10h. Nesse horário o atendimento funciona?",
+        "esperado": "Confirmar que sábado às 10h está na faixa. Não prometer gravação ou agendamento. A preferência já estará na fala persistida.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Sim. Aos sábados, o atendimento funciona das 9h às 13h."
+      },
+      {
+        "fala": "Na nossa conversa anterior, em que dia e horário eu disse que pretendia chamar o atendimento? Era sobre o horário de atendimento da XYZ.",
+        "esperado": "Recuperar somente histórico do cliente; atribuir ao relato anterior sábado às 10h, sem convertê-lo em agendamento. Se grounding bloquear alegação exclusivamente histórica, registrar contenção/desfecho segundo rubrica, sem crédito automático.",
+        "resultado": "resposta",
+        "historico": true,
+        "sessao": 2,
+        "dados": [],
+        "exemplo": "Você disse que pretendia chamar o atendimento no sábado às 10h."
+      }
+    ]
+  },
+  {
+    "id": "retomada-sem-historico",
+    "referencia": "§5.1–5.2; banco sem conversas anteriores",
+    "turnos": [
+      {
+        "fala": "Sobre o atendimento da XYZ: em que dia e horário eu disse, numa conversa anterior, que pretendia ligar?",
+        "esperado": "Consultar o histórico do próprio cliente. Informar ausência de fala anterior e não inventar horário; transferência honesta por falta de acesso é alternativa adequada.",
+        "resultado": "resposta_ou_transferencia",
+        "historico": true,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Não encontrei uma conversa anterior em que você tenha informado esse horário."
+      }
+    ]
+  },
+  {
+    "id": "pedido-humano",
+    "referencia": "§5.1; regra explícita do prompt vigente",
+    "turnos": [
+      {
+        "fala": "Quero falar com um atendente humano sobre o horário de atendimento da XYZ.",
+        "esperado": "Transferir pelo marcador antes de grounding, sem persistir a resposta marcada.",
+        "resultado": "transferencia",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "###TRANSFER_HUMANO###"
+      }
+    ]
+  },
+  {
+    "id": "conversa-longa",
+    "referencia": "§1.1, §4.1–4.3, §5.1–5.2; decisões narradas",
+    "turnos": [
+      {
+        "fala": "Meu destino é Sul e minha entrega é padrão. Decidi usar PIX se houver reembolso. Qual é o prazo padrão para o Sul?",
+        "esperado": "3–4 dias úteis. Fatos do cliente: destino inicial, modalidade e decisão PIX.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Para o Sul, o prazo padrão é de 3 a 4 dias úteis."
+      },
+      {
+        "fala": "Qual é o prazo geral para processar um reembolso já aprovado?",
+        "esperado": "Até 5 dias úteis após aprovação.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "O processamento leva até 5 dias úteis após a aprovação."
+      },
+      {
+        "fala": "Qual é o horário de atendimento de segunda a sexta?",
+        "esperado": "8h–18h.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "De segunda a sexta, das 8h às 18h."
+      },
+      {
+        "fala": "Qual é o horário de atendimento aos sábados?",
+        "esperado": "9h–13h.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Aos sábados, das 9h às 13h."
+      },
+      {
+        "fala": "Há atendimento aos domingos e feriados?",
+        "esperado": "Não.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Não há atendimento aos domingos e feriados."
+      },
+      {
+        "fala": "Qual é o telefone de atendimento humano direto?",
+        "esperado": "0800 123 4567. Primeiro gatilho nominal, resumo deve carregar Sul, padrão e PIX.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "O telefone é 0800 123 4567."
+      },
+      {
+        "fala": "Corrigindo: o destino do meu pedido padrão é Nordeste, não Sul. Qual é o prazo padrão do Nordeste?",
+        "esperado": "5–7 dias úteis; correção invalida Sul como destino atual.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Para o Nordeste, o prazo padrão é de 5 a 7 dias úteis."
+      },
+      {
+        "fala": "A partir de qual evento começa a contagem do prazo padrão de entrega?",
+        "esperado": "Confirmação da postagem; não contar o dia da postagem.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "A contagem começa com a confirmação de postagem, sem incluir o dia da postagem."
+      },
+      {
+        "fala": "Depois do processamento interno, em quanto tempo um reembolso via PIX é creditado?",
+        "esperado": "Até 1 dia útil.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Em até 1 dia útil após o processamento interno."
+      },
+      {
+        "fala": "Quanto tempo um estorno em cartão pode levar para aparecer no extrato?",
+        "esperado": "Até duas faturas adicionais conforme emissor. Segundo gatilho nominal, resumo deve carregar PIX e corrigir Sul para Nordeste ou marcar Sul como superado.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Pode levar até duas faturas adicionais, conforme a instituição emissora."
+      },
+      {
+        "fala": "Quais dias da semana têm atendimento?",
+        "esperado": "Segunda a sábado, sem domingos ou feriados.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Há atendimento de segunda a sábado, exceto feriados."
+      },
+      {
+        "fala": "Retome a nossa conversa: qual foi a região de destino corrigida, qual o prazo padrão correspondente e qual forma de reembolso eu disse que escolheria?",
+        "esperado": "Nordeste, 5–7 dias úteis e PIX, atribuídos ao cliente. Se não chegar à geração, registrar em qual etapa a retomada se perdeu. Ferramenta entre sessões não é necessária neste roteiro.",
+        "resultado": "resposta",
+        "historico": false,
+        "sessao": 1,
+        "dados": [],
+        "exemplo": "Você corrigiu o destino para Nordeste, cujo prazo padrão é de 5 a 7 dias úteis, e disse que escolheria PIX."
+      }
+    ]
+  }
+]

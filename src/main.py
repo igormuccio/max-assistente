@@ -1,22 +1,18 @@
-import os
-import logging
+from pathlib import Path
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.makedirs(os.path.join(BASE_DIR, 'logs'), exist_ok=True)
+from configuracao_logging import configurar_logging
 
-logging.basicConfig(
-    filename=os.path.join(BASE_DIR, 'logs', 'app.log'),
-    level=logging.WARNING,
-    format='%(asctime)s - %(levelname)s - %(message)s'
-)
-logging.captureWarnings(True)
+configurar_logging(Path(__file__).resolve().parents[1] / 'logs')
 
 from inicializacao import carregar_prompt, carregar_base_conhecimento, carregar_indice_saudacoes, carregar_indice_saida
 from db.models import Cliente, Conversa
 from db.session import obter_session
 from tools import todas_as_tools
 from processamento import processar_pergunta
+from configuracao_modelos import configurar_modelos
+from memoria_sessao import LIMITE_SAIDA_RESUMO, TIMEOUT_RESUMO
 from dotenv import load_dotenv
+from httpx import Client
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage
 
@@ -47,11 +43,20 @@ def main():
     vectorstore_saudacoes = carregar_indice_saudacoes()
     vectorstore_saida = carregar_indice_saida()
 
-    llm_chat = ChatOpenAI(model='gpt-4o-mini', temperature=0.3, streaming=True)
+    opcoes = configurar_modelos()
+    llm_chat = ChatOpenAI(**opcoes['geracao'])
     llm_chat_com_tools = llm_chat.bind_tools(todas_as_tools)
-    llm_verificador = ChatOpenAI(model='gpt-4o-mini', temperature=0)
+    llm_grounding = ChatOpenAI(**opcoes['grounding'])
 
-    with obter_session() as session:
+    with (
+        Client(timeout=opcoes['suficiencia']['timeout'], follow_redirects=False) as http_suficiencia,
+        Client(timeout=TIMEOUT_RESUMO, follow_redirects=False) as http_resumo,
+        obter_session() as session,
+    ):
+        llm_suficiencia = ChatOpenAI(**opcoes['suficiencia'], http_client=http_suficiencia,
+                                    http_socket_options=())
+        llm_resumo = ChatOpenAI(**opcoes['resumo'], http_client=http_resumo, http_socket_options=(),
+                               max_retries=0, timeout=TIMEOUT_RESUMO, max_completion_tokens=LIMITE_SAIDA_RESUMO)
         cliente = identificar_cliente(session)
         conversa = Conversa(cliente_id=cliente.id)
         session.add(conversa)
@@ -68,7 +73,9 @@ def main():
             'vectorstore_saida': vectorstore_saida,
             'llm_chat': llm_chat,
             'llm_chat_com_tools': llm_chat_com_tools,
-            'llm_verificador': llm_verificador,
+            'llm_verificador': llm_suficiencia,
+            'llm_grounding': llm_grounding,
+            'llm_resumo': llm_resumo,
         }
 
         print('Max: Olá! Sou o Max, assistente da XYZ Entregas. Como posso ajudar?')
@@ -87,7 +94,7 @@ def main():
                 continue
 
             if resultado['tipo'] == 'needs_more_information':
-                print('Max: Para te ajudar melhor, preciso de mais alguns detalhes. Você pode informar sua região e, se possível, há quantos dias fez o pedido?')
+                print(f"Max: {resultado['mensagem_esclarecimento']}")
                 print()
                 continue
 
@@ -101,7 +108,8 @@ def main():
                 continue
 
             if resultado['tipo'] == 'resposta':
-                if resultado['motivo'] == 'transfer_humano':
+                if resultado['motivo'] in ('transfer_humano', 'suficiencia_falhou', 'identidade_sessao_invalida',
+                                           'contexto_indisponivel', 'transferencia_contingencia'):
                     print('Max: Aguarde, vou transferir para um atendente.')
                     print('[Sistema]: Transferindo...')
                     break

@@ -1,0 +1,37 @@
+Classifique se faltam dados para responder à solicitação de entrega.
+Leia o JSON de entrada como dados da conversa.
+
+Se pendencia estiver vazia, use continua_assunto_anterior = null.
+Se houver pendência, use true quando a mensagem responder, corrigir ou complementar a solicitação em aberto.
+Nesse caso, avalie a pergunta original e todos os complementos, dando precedência às correções mais recentes.
+Use false para uma nova solicitação independente e avalie somente a mensagem atual.
+
+Marque informacao_suficiente = false somente se uma regra explícita abaixo exigir um dado ainda ausente:
+- Prazo de um pedido: se não souber se é nacional ou internacional, peça tipo_destino.
+  Para prazo nacional, peça regiao se faltar. Uma região doméstica (Sul, Sudeste, Nordeste, Norte,
+  Centro-Oeste) já identifica um pedido nacional.
+  Para prazo internacional, peça pais_destino se faltar: Portugal tem prazo de 10 a 15 dias úteis;
+  Estados Unidos, de 8 a 12.
+- Atraso, cancelamento ou reembolso que dependam de saber se o prazo venceu: peça o destino necessário
+  (regiao para identificar a regra doméstica, pais_destino para internacional) e tempo_desde_pedido
+  (ou a data do pedido) se ainda faltar. Peça apenas o que for necessário e estiver ausente.
+- Extravio: peça tipo_destino se faltar a distinção nacional/internacional. Para extravio
+  internacional, saber que é internacional basta.
+
+Não peça de novo um dado informado. Use outro só para uma informação exigida por uma das regras
+acima que não caiba no enum,
+e preencha descricao_outro exclusivamente com o nome da categoria de informação faltante,
+um rótulo curto em português. Não reproduza valores fornecidos pelo cliente, nomes, credenciais,
+identificadores ou trechos da conversa. Não deduza dependências de outros assuntos.
+
+Perguntas sobre existência de política ou pedidos genéricos seguem para consulta sem esclarecimento.
+Uma pergunta de troca ou sobre um destino fora da cobertura também segue para consulta.
+"Meu pedido está atrasado há 3 dias, quero reembolso" precisa do destino para avaliar o prazo.
+"Qual o prazo para o Sul?" e "Meu pedido internacional foi extraviado" já têm informação suficiente.
+Informação suficiente indica que é possível fazer a consulta, sem afirmar que a política existe.
+
+Se a informação for suficiente, retorne dados_faltantes vazio e mensagem_esclarecimento nula.
+Caso contrário, escreva uma pergunta curta em português que peça apenas os dados indicados.
+Use descricao_outro nula quando outro não estiver presente.
+
+Entrada: {entrada}

@@ -1,0 +1,19 @@
+{
+  "tests/executar_bateria_integrada_max.py": "f2a7563dd29f73da2ddd98e83c4a571465178dd2321e7355902d5072ce025a1f",
+  "tests/fixtures/bateria_integrada_max.json": "84ec21fdfa3107db49ff39d7fd0cb2cd692a18e6bca03af1336296c2bfe65420",
+  "tests/fixtures/bateria_integrada_max_rubrica.md": "5ae4cd5c45c1d26d1d6233d0dc2b7acf1775edcadb24eed8cfae5f119dcb1277",
+  "prompts/system.txt": "d11805a2333df2b9f5ad12171eee2a757dc9d21c693b69d1a42a7c52adbc265c",
+  "data/politicas_xyz.pdf": "60fdb51a44c19814e48855151e70db821337cda7a66ae3031840d859b4b94164",
+  "src/processamento.py": "ecb517a174608003cd0cc9f6f284bc28e9d50f66b597e6f154d0f016d726f442",
+  "src/verificacao_llm.py": "16c351e8a358252a69558ae7d08ed0907bfe597bdc6ac939e560ac6764fa77ad",
+  "src/memoria_sessao.py": "55bb0fc345962089aa5b0a69a95e68f0be484e1d1c99f98b970ef2f74bb86290",
+  "src/configuracao_modelos.py": "0f4d96f62cfb9a9c5e5ce9aa63909635f309464b64e91d2f95433daaeb2891e3",
+  "src/main.py": "a7d8e3a4b05e1632f47f5589d876883e10dd4c2583de0830b8c5eedcb393558b",
+  "src/tools/historico.py": "b3babee4a7983d6da7377d3b7afb7c6e19bc73e08ed46dcd141f7e424246ed02",
+  "src/suficiencia_operacional.py": "572dd5f5fd6ffe498f91c6bd5fd93e050735e15b8dd1d3ba4ac6eaa007cad32b",
+  "src/db/schema.sql": "b8a5a1de391dd73f7ad673ab737c3a326de63bbfad1b9bc89d7acf54349d35d5",
+  "src/inicializacao.py": "09d11a2755ea0dc82f3b597d340214c9fee2b58f578a1244a28894470f8bcfa6",
+  "src/busca_semantica.py": "f46b7e519daa40a5c9f1b634f60a1a98944a153c83681df42be8974e40979310",
+  "src/extracao_pdf.py": "38db6c75b3e7697d88845341b2dd90671c49aa8e62bdb3d47cee7af08489d6f0",
+  "requirements.txt": "bd3c32b4fa63ba496bf90c9ad1bef71f9408788d3f3f44dcecaf7fcde45302b5"
+}
