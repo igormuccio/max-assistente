@@ -1,0 +1,45 @@
+{
+  "model": "gpt-6-luna",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "classificar",
+        "strict": true,
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "acao": {
+              "type": "string",
+              "enum": [
+                "saudacao",
+                "transferir",
+                "prosseguir"
+              ]
+            },
+            "mensagem_saudacao": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "acao",
+            "mensagem_saudacao"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": {
+    "type": "function",
+    "function": {
+      "name": "classificar"
+    }
+  },
+  "parallel_tool_calls": false
+}

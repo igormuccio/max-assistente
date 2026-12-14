@@ -10,6 +10,7 @@ from langchain_core.messages import HumanMessage, AIMessage, ToolMessage
 from busca_semantica import buscar_contexto, eh_saudacao, eh_intencao_saida, filtrar_intencao_provisoria
 from verificacao_llm import TransferenciaSolicitada, preparar_grounding, verificar_grounding
 from suficiencia_operacional import classificar_suficiencia
+from classificador_entrada import classificar_entrada
 from transferencia_independente import classificar_transferencia, ler_fala_anterior
 from memoria_sessao import contexto_admissivel, resumir_se_necessario
 from db.models import Mensagem
@@ -72,7 +73,9 @@ def _transferir_identidade_invalida():
             'motivo': 'identidade_sessao_invalida', 'tool_calls': []}
 
 
-def _avaliar_transferencia_independente(pergunta, estado, cliente_id):
+def _avaliar_transferencia_independente(pergunta, estado, cliente_id, *, classificar=None):
+    if classificar is None:
+        classificar = classificar_transferencia
     try:
         anterior = ler_fala_anterior(estado['session'], estado['conversa'].id, cliente_id)
     except SQLAlchemyError as erro:
@@ -81,12 +84,16 @@ def _avaliar_transferencia_independente(pergunta, estado, cliente_id):
                        type(erro).__name__)
         confirmacao = None
     else:
-        confirmacao = classificar_transferencia(pergunta, anterior)
-    if confirmacao is False:
+        confirmacao = classificar(pergunta, anterior)
+    acao = getattr(confirmacao, 'acao', None)
+    if acao == 'saudacao':
+        return {'tipo': 'saudacao', 'mensagem_saudacao': confirmacao.mensagem_saudacao}
+    if confirmacao is False or acao == 'prosseguir':
         return None
 
-    motivo = 'transfer_humano' if confirmacao is True else 'transferencia_contingencia'
-    origem = 'intencao_confirmada' if confirmacao is True else 'contingencia_operacional'
+    solicitada = confirmacao is True or acao == 'transferir'
+    motivo = 'transfer_humano' if solicitada else 'transferencia_contingencia'
+    origem = 'intencao_confirmada' if solicitada else 'contingencia_operacional'
     try:
         _registrar_mensagens(estado, ('cliente', pergunta))
     except SQLAlchemyError:
@@ -102,7 +109,8 @@ def _avaliar_transferencia_independente(pergunta, estado, cliente_id):
 
 def processar_pergunta(pergunta, estado, *, contexto_experimental=False, memoria_contextual_b=False,
                        roteamento_recuperacao=False, transferencia_prioritaria=False,
-                       transferencia_independente=False, sem_filtro_saudacao=False):
+                       transferencia_independente=False, sem_filtro_saudacao=False,
+                       roteamento_entrada=False):
     if roteamento_recuperacao and not memoria_contextual_b:
         raise ValueError('Roteamento experimental requer B')
     if contexto_experimental and memoria_contextual_b:
@@ -116,11 +124,17 @@ def processar_pergunta(pergunta, estado, *, contexto_experimental=False, memoria
     if sem_filtro_saudacao and not transferencia_independente:
         raise ValueError('Contraste de saudação requer o classificador independente')
 
-    if transferencia_independente:
+    if roteamento_entrada and (
+            not memoria_contextual_b or roteamento_recuperacao or transferencia_prioritaria
+            or transferencia_independente or sem_filtro_saudacao):
+        raise ValueError('Roteador de entrada requer B binária e substitui o classificador de transferência')
+
+    if transferencia_independente or roteamento_entrada:
         cliente_id = _identidade_autorizada(estado)
         if cliente_id is None:
             return _transferir_identidade_invalida()
-        terminal = _avaliar_transferencia_independente(pergunta, estado, cliente_id)
+        terminal = _avaliar_transferencia_independente(
+            pergunta, estado, cliente_id, classificar=classificar_entrada if roteamento_entrada else None)
         if terminal is not None:
             return terminal
 
@@ -142,12 +156,12 @@ def processar_pergunta(pergunta, estado, *, contexto_experimental=False, memoria
             if eh_intencao_saida(estado['vectorstore_saida'], pergunta):
                 return {'tipo': 'saida'}
 
-        if not sem_filtro_saudacao:
+        if not (sem_filtro_saudacao or roteamento_entrada):
             with _etapa('saudacao'):
                 if eh_saudacao(estado['vectorstore_saudacoes'], pergunta):
                     return {'tipo': 'saudacao'}
 
-    if not transferencia_independente:
+    if not (transferencia_independente or roteamento_entrada):
         cliente_id = _identidade_autorizada(estado)
         if cliente_id is None:
             return _transferir_identidade_invalida()

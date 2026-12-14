@@ -36,11 +36,13 @@ def identificar_cliente(session):
     return cliente
 
 
-def main():
+def main(*, roteamento_entrada=False):
     print('Carregando Max...')
     system_prompt = carregar_prompt()
     retriever = carregar_base_conhecimento()
-    vectorstore_saudacoes = carregar_indice_saudacoes()
+    vectorstore_saudacoes = {} if roteamento_entrada else {
+        'vectorstore_saudacoes': carregar_indice_saudacoes()
+    }
     vectorstore_saida = carregar_indice_saida()
 
     opcoes = configurar_modelos()
@@ -69,7 +71,7 @@ def main():
             'messages': [SystemMessage(content=system_prompt)],
             'tentativas_sem_contexto': 0,
             'retriever': retriever,
-            'vectorstore_saudacoes': vectorstore_saudacoes,
+            **vectorstore_saudacoes,
             'vectorstore_saida': vectorstore_saida,
             'llm_chat': llm_chat,
             'llm_chat_com_tools': llm_chat_com_tools,
@@ -82,14 +84,18 @@ def main():
 
         while True:
             pergunta = input('Você: ')
-            resultado = processar_pergunta(pergunta, estado)
+            if roteamento_entrada:
+                resultado = processar_pergunta(
+                    pergunta, estado, memoria_contextual_b=True, roteamento_entrada=True)
+            else:
+                resultado = processar_pergunta(pergunta, estado)
 
             if resultado['tipo'] == 'saida':
                 print('Max: Até mais!')
                 break
 
             if resultado['tipo'] == 'saudacao':
-                print('Max: Olá! Como posso te ajudar hoje?')
+                print('Max:', resultado.get('mensagem_saudacao', 'Olá! Como posso te ajudar hoje?'))
                 print()
                 continue
 
@@ -124,4 +130,9 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    from argparse import ArgumentParser
+
+    parser = ArgumentParser()
+    parser.add_argument('--experimental-b', action='store_true',
+                        help='Usa B experimental com o classificador unificado de entrada.')
+    main(roteamento_entrada=parser.parse_args().experimental_b)

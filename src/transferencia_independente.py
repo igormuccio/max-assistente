@@ -50,17 +50,20 @@ def ler_fala_anterior(sessao, conversa_id, cliente_id):
     return sessao.execute(consulta).one_or_none()
 
 
-def _payload(pergunta, anterior):
-    prompt, config = _artefatos()
+def _mensagens(prompt, pergunta, anterior):
     if anterior is not None:
         remetente, texto = anterior
         autor = {'cliente': 'Cliente', 'max': 'Assistente'}[remetente]
         pergunta = f'{autor} (fala imediatamente anterior): {texto}\nCliente (mensagem atual): {pergunta}'
-    return dict(config, messages=[{'role': 'system', 'content': prompt},
-                                  {'role': 'user', 'content': pergunta}])
+    return [{'role': 'system', 'content': prompt}, {'role': 'user', 'content': pergunta}]
 
 
-def _ler_veredito(resposta, modelo):
+def _payload(pergunta, anterior):
+    prompt, config = _artefatos()
+    return dict(config, messages=_mensagens(prompt, pergunta, anterior))
+
+
+def _ler_argumentos(resposta, modelo):
     if resposta.model != modelo:
         return None, 'modelo_incompativel'
     if len(resposta.choices) != 1:
@@ -80,10 +83,21 @@ def _ler_veredito(resposta, modelo):
         pares = json.loads(chamada.function.arguments, object_pairs_hook=list)
     except (ValueError, TypeError, RecursionError):
         return None, 'argumentos_invalidos'
-    if (not isinstance(pares, list) or len(pares) != 1 or not isinstance(pares[0], tuple)
-            or pares[0][0] != CAMPO or type(pares[0][1]) is not bool):
+    if not isinstance(pares, list) or not all(isinstance(par, tuple) for par in pares):
         return None, 'argumentos_invalidos'
-    return pares[0][1], 'ok'
+    campos = dict(pares)
+    if len(campos) != len(pares):
+        return None, 'argumentos_invalidos'
+    return campos, 'ok'
+
+
+def _ler_veredito(resposta, modelo):
+    campos, codigo = _ler_argumentos(resposta, modelo)
+    if campos is None:
+        return None, codigo
+    if campos.keys() != {CAMPO} or type(campos[CAMPO]) is not bool:
+        return None, 'argumentos_invalidos'
+    return campos[CAMPO], 'ok'
 
 
 def _contador(objeto, campo):
@@ -91,7 +105,7 @@ def _contador(objeto, campo):
     return valor if type(valor) is int and valor >= 0 else None
 
 
-async def _classificar(payload, inicio, *, transporte=None):
+async def _classificar(payload, inicio, *, transporte=None, ler_veredito=_ler_veredito):
     correlacao = uuid4().hex
     restante = ORCAMENTO_SEGUNDOS - (monotonic() - inicio)
     if restante <= 0:
@@ -119,14 +133,15 @@ async def _classificar(payload, inicio, *, transporte=None):
                             saldo = ORCAMENTO_SEGUNDOS - (monotonic() - inicio)
                             codigo, espera = _classificar_falha(erro, saldo, {})
                         else:
-                            veredito, codigo = _ler_veredito(resposta, payload['model'])
+                            veredito, codigo = ler_veredito(resposta, payload['model'])
                             espera = None
                         uso = getattr(resposta, 'usage', None)
                         repetir = tentativa == 1 and espera is not None and espera < saldo
                         logger.info(
                             'intencao_transferencia id=%s tentativa=%d codigo=%s repetir=%s confirmacao=%s '
                             'latencia_ms=%.1f tokens_entrada=%s tokens_saida=%s cache=%s',
-                            correlacao, tentativa, codigo, repetir, veredito, (monotonic() - inicio_tentativa) * 1000,
+                            correlacao, tentativa, codigo, repetir, getattr(veredito, 'acao', veredito),
+                            (monotonic() - inicio_tentativa) * 1000,
                             _contador(uso, 'prompt_tokens'), _contador(uso, 'completion_tokens'),
                             _contador(getattr(uso, 'prompt_tokens_details', None), 'cached_tokens'),
                         )
