@@ -23,7 +23,8 @@ class TestCandidatoSuficienciaV2(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         manifesto = json.loads((RAIZ / 'tests/fixtures/manifesto_alternativa_a.json').read_text())
-        assert hashlib.sha256(SNAPSHOT.read_bytes()).hexdigest() == manifesto[str(SNAPSHOT.relative_to(RAIZ))]
+        conteudo = SNAPSHOT.read_bytes().replace(b'\r\n', b'\n')
+        assert hashlib.sha256(conteudo).hexdigest() == manifesto[SNAPSHOT.relative_to(RAIZ).as_posix()]
         spec = importlib.util.spec_from_file_location('referencia_v2', SNAPSHOT)
         cls.v2 = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(cls.v2)
@@ -56,7 +57,7 @@ class TestCandidatoSuficienciaV2(unittest.TestCase):
                     }]})
 
                 configuracao = configurar_modelos({'MAX_MODELO_SUFICIENCIA': 'gpt-6-luna'})
-                self.assertEqual(configuracao['grounding']['model'], 'gpt-4o-mini')
+                self.assertEqual(configuracao['grounding']['model'], 'gpt-6-luna')
                 opcoes = configuracao['suficiencia']
                 self.assertIs(opcoes['use_responses_api'], False)
                 with httpx.Client(transport=httpx.MockTransport(transporte), follow_redirects=False) as http:
@@ -77,7 +78,7 @@ class TestCandidatoSuficienciaV2(unittest.TestCase):
                  'VerificacaoInformacao')
 
         def definicoes(p):
-            return {n.name: ast.dump(n) for n in ast.parse(p.read_text()).body
+            return {n.name: ast.dump(n) for n in ast.parse(p.read_text(encoding='utf-8')).body
                     if isinstance(n, ast.ClassDef) and n.name in nomes}
 
         self.assertEqual(set(definicoes(SNAPSHOT)), set(nomes))

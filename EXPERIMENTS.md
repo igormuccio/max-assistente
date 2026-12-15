@@ -7573,3 +7573,14 @@ PostgreSQL 16 descartável com dados sintéticos, rede Docker `none` e socket Un
 | `transporte_retry_embeddings.py` | Aplica admissão, provisionamento e retry experimental restrito ao transporte de embeddings. | Unitários simulam HTTP, provisões e sequência sem dados privados. Reprodução da coleta depende do manifesto correspondente e do executor com os controles aprovados. |
 
 **Inventário atualizado.** São 24 caminhos candidatos: os 21 da inspeção anterior e os três arquivos contemporâneos descritos acima. Para um checkpoint público, os módulos de teste e instrumentação devem ser tratados em conjunto com suas dependências de código; a reprodução nominal contemporânea não depende das trilhas financeiras privadas. Os executores históricos são preserváveis como código, com documentação explícita dos pré-requisitos privados e sem apresentar a ausência desses arquivos em um clone público como defeito da aplicação. As trilhas, fichas e vínculos cegos, resultados brutos, manifestos vinculados a essa evidência privada e os logs locais permanecem ignorados. Holdout, backups, arquivos de ambiente, credenciais, bancos, caches e índices regeneráveis ficam fora da seleção. Branch `max/esclarecimento-conversacional`, HEAD `c2037adc59acc52b00e0fd0e31a48ca708fae4d0`, quatro rastreados modificados, 20 não rastreados e staging vazio. Nenhum commit, push ou merge.
+
+## Consolidação do modelo padrão e portabilidade
+
+- GPT-6 Luna definido como modelo padrão da aplicação.
+- Preservada a sobrescrita por variáveis de ambiente.
+- Atualizado o .env.example.
+- Atualizadas as expectativas dos testes referentes ao modelo padrão.
+- Corrigidas incompatibilidades com Windows relativas a caminhos,
+  quebras de linha e codificação UTF-8.
+- Preservados os snapshots e manifestos históricos.
+- Validação local: 8/8 testes aprovados, sem chamadas reais à API.

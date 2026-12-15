@@ -10,11 +10,19 @@ from configuracao_modelos import configurar_modelos
 
 
 class TestConfiguracaoLuna(unittest.TestCase):
-    def test_padrao_preserva_parametros_existentes(self):
+    def test_padrao_utiliza_luna(self):
         opcoes = configurar_modelos({})
-        self.assertEqual(opcoes['geracao'], {'model': 'gpt-4o-mini', 'temperature': .3, 'streaming': True})
-        for papel in ('grounding', 'resumo'):
-            self.assertEqual(opcoes[papel], {'model': 'gpt-4o-mini', 'temperature': 0})
+
+        for papel in ('geracao', 'suficiencia', 'grounding', 'resumo'):
+            self.assertEqual(opcoes[papel]['model'], 'gpt-6-luna')
+            self.assertIs(opcoes[papel]['use_responses_api'], False)
+            self.assertEqual(opcoes[papel]['reasoning_effort'], 'none')
+            self.assertEqual(
+                opcoes[papel]['temperature'],
+                .3 if papel == 'geracao' else 0
+            )
+
+        self.assertIs(opcoes['geracao']['streaming'], True)
 
     def test_timeout_e_zero_retries_apenas_na_suficiencia(self):
         for ambiente, segundos in (({}, 10), ({'MAX_TIMEOUT_SUFICIENCIA': '2.5'}, 2.5)):

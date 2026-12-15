@@ -1,7 +1,7 @@
 from math import isfinite
 from os import environ
 
-MODELO_PADRAO = 'gpt-4o-mini'
+MODELO_PADRAO = 'gpt-6-luna'
 MODELO_LUNA = 'gpt-6-luna'
 TIMEOUT_SUFICIENCIA_PADRAO = 10.0
 
