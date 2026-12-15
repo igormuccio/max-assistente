@@ -11,3 +11,9 @@ def eh_intencao_saida(vectorstore_saida, pergunta):
     resultados = vectorstore_saida.similarity_search_with_relevance_scores(pergunta, k=1)
     _, score = resultados[0]
     return score >= 0.85
+
+def filtrar_intencao_provisoria(vectorstore, pergunta):
+    documento, score = vectorstore.similarity_search_with_relevance_scores(pergunta, k=1)[0]
+    passou = score >= 0.85
+    integral = passou and pergunta.strip().lower() == documento.page_content.strip().lower()
+    return passou, integral

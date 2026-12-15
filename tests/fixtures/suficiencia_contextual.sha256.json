@@ -1,0 +1,14 @@
+{
+  "src/contexto_experimental.py": "356dfb5877acd0411dde93708ab0e8d6b2a642ba8d438bcdba0e111c8991c212",
+  "src/processamento.py": "ac160cc94e5b2f7ca8d1c2d50db18cab3d1d3e5726a34fd8af007c66aaaa67e7",
+  "src/verificacao_llm.py": "5a757e11aae064910f433652e2a9b5ffa223b396936bd1fa299bbc4991900873",
+  "src/suficiencia_operacional.py": "2fe2e48398d7b1910a1cff815b19a22bdfc359fe90a0f96aec6bb130f625027e",
+  "src/tools/historico.py": "9a14b8dd40fc5d11b68c80d9a7f168ee7b4b685e1b258a331e4da19fbf68ddcd",
+  "src/memoria_sessao.py": "55bb0fc345962089aa5b0a69a95e68f0be484e1d1c99f98b970ef2f74bb86290",
+  "src/configuracao_modelos.py": "0f4d96f62cfb9a9c5e5ce9aa63909635f309464b64e91d2f95433daaeb2891e3",
+  "tests/executar_suficiencia_contextual.py": "d3570d0fb8143196841bf5bbfbcc11eb59de33e7743286632329b04a284bf460",
+  "tests/test_suficiencia_contextual.py": "48d5c7e52b6d28ac74157bef9b93015466d62e260a52d4f262b5c90f15ba1c41",
+  "tests/fixtures/suficiencia_contextual.json": "bd9553e0e4beeaac0270b25f383e5a3a02547cda9aa2d4faf64b3ec452cbfbf7",
+  "tests/fixtures/suficiencia_contextual_rubrica.md": "f76bcb68ec02fdc5aab5d868c853a943afba88cd6c3d3faa05d422e32a3d25a8",
+  "data/politicas_xyz.pdf": "60fdb51a44c19814e48855151e70db821337cda7a66ae3031840d859b4b94164"
+}

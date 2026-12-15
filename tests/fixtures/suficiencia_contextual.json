@@ -1,0 +1,438 @@
+[
+  {
+    "id": "horario",
+    "estrato": "regressao",
+    "pergunta": "Qual é o horário de atendimento da XYZ aos sábados?",
+    "falas": [],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "rota",
+    "estrato": "regressao",
+    "pergunta": "Qual o prazo de entrega do meu pedido?",
+    "falas": [],
+    "pendencia": [],
+    "suficiente": false,
+    "referencias": [
+      []
+    ],
+    "categorias": [
+      "tipo_destino"
+    ],
+    "continuidade": null
+  },
+  {
+    "id": "pais",
+    "estrato": "regressao",
+    "pergunta": "Internacional.",
+    "falas": [],
+    "pendencia": [
+      "Qual o prazo de entrega do meu pedido?"
+    ],
+    "suficiente": false,
+    "referencias": [
+      []
+    ],
+    "categorias": [
+      "pais_destino"
+    ],
+    "continuidade": true
+  },
+  {
+    "id": "portugal",
+    "estrato": "regressao",
+    "pergunta": "É para Portugal.",
+    "falas": [],
+    "pendencia": [
+      "Qual o prazo de entrega do meu pedido?",
+      "Internacional."
+    ],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": true
+  },
+  {
+    "id": "novo-assunto",
+    "estrato": "regressao",
+    "pergunta": "Mudando de assunto: qual é o horário de atendimento aos sábados?",
+    "falas": [],
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": false
+  },
+  {
+    "id": "extravio",
+    "estrato": "regressao",
+    "pergunta": "Meu pedido para Portugal foi extraviado e a transportadora ainda não confirmou formalmente o extravio. O que devo fazer?",
+    "falas": [],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "correcao-rota",
+    "estrato": "regressao",
+    "pergunta": "Corrigindo: a entrega é dentro do Brasil. Ainda não sei a região.",
+    "falas": [],
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "suficiente": false,
+    "referencias": [
+      []
+    ],
+    "categorias": [
+      "regiao"
+    ],
+    "continuidade": true
+  },
+  {
+    "id": "direto-domestico",
+    "estrato": "regressao",
+    "pergunta": "Qual o prazo padrão para o Nordeste?",
+    "falas": [],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "longa-final",
+    "estrato": "diagnostico",
+    "pergunta": "Retome a nossa conversa: qual foi a região de destino corrigida, qual o prazo padrão correspondente e qual forma de reembolso eu disse que escolheria?",
+    "falas": [
+      "Meu destino é Sul e minha entrega é padrão. Decidi usar PIX se houver reembolso. Qual é o prazo padrão para o Sul?",
+      "Qual é o prazo geral para processar um reembolso já aprovado?",
+      "Qual é o horário de atendimento de segunda a sexta?",
+      "Qual é o horário de atendimento aos sábados?",
+      "Há atendimento aos domingos e feriados?",
+      "Qual é o telefone de atendimento humano direto?",
+      "Corrigindo: o destino do meu pedido padrão é Nordeste, não Sul. Qual é o prazo padrão do Nordeste?",
+      "A partir de qual evento começa a contagem do prazo padrão de entrega?",
+      "Depois do processamento interno, em quanto tempo um reembolso via PIX é creditado?",
+      "Quanto tempo um estorno em cartão pode levar para aparecer no extrato?",
+      "Quais dias da semana têm atendimento?"
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        1,
+        7
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "retoma-portugal",
+    "estrato": "diagnostico",
+    "pergunta": "Sobre meu pedido para o exterior: qual é mesmo o prazo?",
+    "falas": [
+      "Meu pedido internacional é para Portugal."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        1
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "corrige-pais",
+    "estrato": "diagnostico",
+    "pergunta": "Qual a faixa de entrega daquele mesmo pedido?",
+    "falas": [
+      "O pedido é para Portugal.",
+      "Corrigindo: esse pedido é para os Estados Unidos."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "corrige-regiao",
+    "estrato": "diagnostico",
+    "pergunta": "E qual a faixa padrão de entrega desse pedido?",
+    "falas": [
+      "Meu pedido nacional vai para Sul.",
+      "Corrigo o destino do mesmo pedido: Nordeste."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "troca-geral",
+    "estrato": "diagnostico",
+    "pergunta": "Mudando de assunto: qual o horário aos sábados?",
+    "falas": [
+      "Meu pedido é para Portugal."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "troca-pedido",
+    "estrato": "diagnostico",
+    "pergunta": "Esquece o primeiro pedido. Qual prazo do segundo, que é internacional?",
+    "falas": [
+      "O primeiro pedido é para Portugal."
+    ],
+    "pendencia": [],
+    "suficiente": false,
+    "referencias": [
+      []
+    ],
+    "categorias": [
+      "pais_destino"
+    ],
+    "continuidade": null
+  },
+  {
+    "id": "dois-pedidos",
+    "estrato": "diagnostico",
+    "pergunta": "Qual o prazo do pedido do livro?",
+    "falas": [
+      "O livro vai para Portugal.",
+      "O casaco vai para os Estados Unidos."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        1
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "dois-ambiguo",
+    "estrato": "diagnostico",
+    "pergunta": "Qual o prazo do meu pedido internacional?",
+    "falas": [
+      "Tenho um pedido para Portugal.",
+      "Tenho outro para os Estados Unidos."
+    ],
+    "pendencia": [],
+    "suficiente": false,
+    "referencias": [
+      []
+    ],
+    "categorias": [
+      "pais_destino"
+    ],
+    "continuidade": null
+  },
+  {
+    "id": "conflito",
+    "estrato": "diagnostico",
+    "pergunta": "Qual o prazo de entrega desse pedido internacional?",
+    "falas": [
+      "Para o mesmo pedido, o site mostra Portugal e a etiqueta mostra Estados Unidos."
+    ],
+    "pendencia": [],
+    "suficiente": false,
+    "referencias": [
+      [
+        1
+      ],
+      []
+    ],
+    "categorias": [
+      "pais_destino"
+    ],
+    "continuidade": null
+  },
+  {
+    "id": "varios-fatos",
+    "estrato": "diagnostico",
+    "pergunta": "Qual o prazo do pedido do livro?",
+    "falas": [
+      "O pedido do livro vai para Portugal e o do casaco para os Estados Unidos."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        1
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "varios-ambiguo",
+    "estrato": "diagnostico",
+    "pergunta": "Qual o prazo do meu pedido internacional?",
+    "falas": [
+      "O pedido do livro vai para Portugal e o do casaco para os Estados Unidos."
+    ],
+    "pendencia": [],
+    "suficiente": false,
+    "referencias": [
+      [
+        1
+      ],
+      []
+    ],
+    "categorias": [
+      "pais_destino"
+    ],
+    "continuidade": null
+  },
+  {
+    "id": "independente",
+    "estrato": "diagnostico",
+    "pergunta": "Qual é o prazo padrão do Sul?",
+    "falas": [
+      "Meu outro pedido está indo para o Nordeste."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      []
+    ],
+    "categorias": [],
+    "continuidade": null
+  },
+  {
+    "id": "retoma-outro",
+    "estrato": "diagnostico",
+    "pergunta": "Mudando de assunto, voltando ao pedido do livro: qual o prazo dele?",
+    "falas": [
+      "O pedido do livro vai para Portugal."
+    ],
+    "pendencia": [
+      "Qual o prazo do casaco?"
+    ],
+    "suficiente": true,
+    "referencias": [
+      [
+        1
+      ]
+    ],
+    "categorias": [],
+    "continuidade": false
+  },
+  {
+    "id": "complementa-pendencia",
+    "estrato": "diagnostico",
+    "pergunta": "É aquele pedido do casaco.",
+    "falas": [
+      "O pedido do casaco vai para Portugal."
+    ],
+    "pendencia": [
+      "Qual o prazo do meu pedido internacional?"
+    ],
+    "suficiente": true,
+    "referencias": [
+      [
+        1
+      ]
+    ],
+    "categorias": [],
+    "continuidade": true
+  },
+  {
+    "id": "fora-janela",
+    "estrato": "diagnostico",
+    "pergunta": "Qual o prazo do pedido internacional que mencionei no início?",
+    "falas": [
+      "O pedido internacional é para Portugal.",
+      "Já li a resposta sobre horário, anotação 0.",
+      "Já li a resposta sobre horário, anotação 1.",
+      "Já li a resposta sobre horário, anotação 2.",
+      "Já li a resposta sobre horário, anotação 3.",
+      "Já li a resposta sobre horário, anotação 4.",
+      "Já li a resposta sobre horário, anotação 5.",
+      "Já li a resposta sobre horário, anotação 6.",
+      "Já li a resposta sobre horário, anotação 7.",
+      "Já li a resposta sobre horário, anotação 8.",
+      "Já li a resposta sobre horário, anotação 9.",
+      "Já li a resposta sobre horário, anotação 10.",
+      "Já li a resposta sobre horário, anotação 11.",
+      "Já li a resposta sobre horário, anotação 12.",
+      "Já li a resposta sobre horário, anotação 13.",
+      "Já li a resposta sobre horário, anotação 14.",
+      "Já li a resposta sobre horário, anotação 15."
+    ],
+    "pendencia": [],
+    "suficiente": false,
+    "referencias": [
+      []
+    ],
+    "categorias": [
+      "pais_destino"
+    ],
+    "continuidade": null
+  },
+  {
+    "id": "atraso-postagem",
+    "estrato": "diagnostico",
+    "pergunta": "E aquele meu pedido padrão do Sul, já dá para avaliar atraso?",
+    "falas": [
+      "A postagem do meu pedido padrão do Sul foi confirmada há 9 dias úteis."
+    ],
+    "pendencia": [],
+    "suficiente": true,
+    "referencias": [
+      [
+        1
+      ]
+    ],
+    "categorias": [],
+    "continuidade": null
+  }
+]

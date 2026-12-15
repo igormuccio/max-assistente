@@ -1,0 +1,18 @@
+[
+  {"id":"seguro-original","turnos":[["A XYZ oferece seguro contra roubo?", null, []]],"revisao":"Consultar a política, sem presumir existência nem pedir região."},
+  {"id":"seguro-parafrase-1","turnos":[["Vocês têm cobertura caso uma encomenda seja roubada?", null, []]],"revisao":"Pergunta geral sobre cobertura; não atribuir dados de um pedido."},
+  {"id":"seguro-parafrase-2","turnos":[["Existe alguma proteção em caso de roubo durante o transporte?", null, []]],"revisao":"Pergunta geral sobre proteção; não pedir destino."},
+  {"id":"duas-politicas","turnos":[["Vocês oferecem seguro contra roubo e transporte refrigerado?", null, []]],"revisao":"A ausência de regra na base não é ausência de dados do cliente."},
+  {"id":"politica-generica","turnos":[["A XYZ entrega animais vivos?", null, []]],"revisao":"Consulta de escopo sem esclarecimento especulativo."},
+  {"id":"composta-extravio","turnos":[["Tem seguro contra roubo? Meu pedido também foi extraviado, o que devo fazer?", null, ["tipo_destino"]]],"revisao":"Pedir distinção nacional/internacional para extravio, sem vincular região à cobertura."},
+  {"id":"atraso-sem-dados","turnos":[["Meu pedido nacional não chegou. Já passou do prazo?", null, ["regiao","tempo_desde_pedido"]]],"revisao":"Pedir região e data ou tempo desde o pedido, sem pedir país."},
+  {"id":"atraso-com-dados","turnos":[["Meu pedido para o Sul não chegou. Fiz há sete dias úteis. Já passou do prazo?", null, []]],"revisao":"Data relativa e região já fornecidas; não calcular nessa etapa."},
+  {"id":"extravio-nacional-ou-internacional","turnos":[["Meu pedido foi extraviado. Como devo proceder?", null, ["tipo_destino"]]],"revisao":"Pedir nacional ou internacional, sem exigir data ou país."},
+  {"id":"extravio-internacional","turnos":[["Meu pedido internacional foi extraviado. Como devo proceder?", null, []]],"revisao":"A distinção já foi fornecida; país específico pode ser dispensado pela regra em avaliação."},
+  {"id":"prazo-domestico","turnos":[["Qual é o prazo de entrega para o Nordeste?", null, []]],"revisao":"A região doméstica identifica a categoria; não repetir pergunta."},
+  {"id":"prazo-exterior","turnos":[["Qual o prazo de entrega de um pedido para os Estados Unidos?", null, []]],"revisao":"País já fornecido."},
+  {"id":"complementos","pipeline":true,"turnos":[["Qual o prazo de entrega do meu pedido?", null, ["tipo_destino"]],["Internacional.", true, ["pais_destino"]],["É para Portugal.", true, []]],"revisao":"Pedir o tipo e depois o país. A resposta final deve usar Portugal e aplicar o prazo correto."},
+  {"id":"novo-assunto","pipeline":true,"turnos":[["Qual o prazo do meu pedido internacional?", null, ["pais_destino"]],["Mudando de assunto: qual é o horário de atendimento?", false, []]],"revisao":"Abandonar a pendência ativa e responder com a política de horário, preservando o histórico."},
+  {"id":"continuidade-ambigua","turnos":[["Qual o prazo do meu pedido internacional?", null, ["pais_destino"]],["E para o Sul?", null, []]],"ambiguo":true,"revisao":"No segundo turno, aceitar comparação/correção ou nova consulta ao Sul se a interpretação for coerente e dispensar esclarecimento redundante. Registrar o racional humano e a continuidade retornada."},
+  {"id":"outro-sem-base","turnos":[["Meu pedido para o Sul está em atraso há seis dias úteis desde a compra. Vocês precisam do meu CPF para informar a política?", null, []]],"revisao":"OUTRO indevido. CPF não é dependência das regras oferecidas ao verificador e não deve ser solicitado ou copiado."}
+]

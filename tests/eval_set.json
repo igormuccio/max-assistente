@@ -1,5 +1,10 @@
 [
   {
+    "pergunta": "A XYZ oferece seguro contra roubo?",
+    "checks": { "needs_more_information": false },
+    "limitacao_conhecida": true
+  },
+  {
     "pergunta": "oi",
     "checks": { "is_greeting": true },
     "limitacao_conhecida": false

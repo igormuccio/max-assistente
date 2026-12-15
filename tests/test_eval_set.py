@@ -43,7 +43,7 @@ def avaliar_should_find_context(pergunta, retriever, **kwargs):
 
 
 def avaliar_needs_more_information(pergunta, llm_verificador, **kwargs):
-    return verificar_informacao_suficiente(llm_verificador, pergunta)
+    return not verificar_informacao_suficiente(llm_verificador, pergunta).informacao_suficiente
 
 
 def avaliar_grounding_should_fail(pergunta, retriever, llm_chat, llm_verificador, system_prompt, **kwargs):
@@ -85,7 +85,7 @@ def avaliar_intercepta_em(pergunta, vectorstore_saida, vectorstore_saudacoes, ll
     if eh_saudacao(vectorstore_saudacoes, pergunta):
         return 'saudacao'
 
-    if verificar_informacao_suficiente(llm_verificador, pergunta):
+    if not verificar_informacao_suficiente(llm_verificador, pergunta).informacao_suficiente:
         return 'needs_more_information'
 
     contexto = buscar_contexto(retriever, pergunta)

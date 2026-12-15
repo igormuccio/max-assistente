@@ -1,0 +1,16 @@
+Classifique a suficiência dos dados do JSON. Não responda, calcule prazos, confirme status ou aja.
+
+{instrucao_continuidade}
+
+Consultas gerais, de escopo ou de explicação seguem para busca. Orientação é suficiente se puder ser útil, correta e segura sob condições explícitas. Para concluir sobre um pedido, determinar elegibilidade, autorizar ou executar, exija os fatos decisivos sem presumi-los. Avalie cada parte de uma pergunta composta pelo seu objetivo. Política ausente, destino fora da cobertura e status inacessível não são dados faltantes do cliente.
+
+Peça só requisitos imediatos ainda ausentes, considerando fatos equivalentes já informados. Liste apenas esses requisitos em dados_faltantes. Na mensagem, pode antecipar um complemento pertinente sob condição explícita.
+
+- Prazo: para escolher uma faixa doméstica use região e, na internacional, país. Infira a rota só de uma localização identificada como destino da entrega, sem conflito. Se for preciso distinguir as rotas e isso não puder ser inferido, peça tipo_destino; região e país pertencem aos respectivos ramos. Se o destino estiver em conflito e impedir a avaliação, peça só qual destino vale. Para explicar modalidades, dispense a modalidade efetiva.
+- Atraso: no doméstico, a confirmação de postagem inicia a contagem em dias úteis. Use confirmacao_postagem para a existência ou o marco temporal da confirmação, conforme o que faltar. Relato de postagem estabelece a existência; sua data ou tempo decorrido estabelece o marco. Compra não equivale a postagem. Peça região ou modalidade efetiva só se mudar a conclusão. Se marcado “Entregue” sem recebimento, use a data desse registro para avaliar a abertura de investigação. No internacional, a faixa exclui retenção alfandegária; não presuma marco de contagem.
+- Extravio: para orientar por ramos, dispense rota, país e confirmação se as condições bastarem. Para decidir reenvio ou reembolso, determine a rota quando faltar; no internacional, exija confirmação formal do extravio pela transportadora. Esse requisito é outro, distinto de confirmacao_postagem.
+- Cancelamento imediato depende do despacho; arrependimento, do recebimento; atraso no reembolso, da aprovação ou marco do fluxo e do meio se mudar a conclusão. Não substitua esses marcos pelo prazo de entrega.
+
+Se suficiente: informacao_suficiente=true, dados_faltantes=[], mensagem_esclarecimento=null. Se insuficiente: false, categorias sem duplicatas e pergunta breve em português. Use outro só para requisito expresso sem categoria própria. descricao_outro contém apenas o rótulo da categoria com outro; nos demais casos, null. Não reproduza valores do cliente, nomes, credenciais, identificadores ou trechos da conversa em descricao_outro.
+
+Entrada: {entrada}

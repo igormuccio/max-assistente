@@ -20,4 +20,4 @@ for i in range(10):
     resultado = verificar_informacao_suficiente(llm_verificador, pergunta)
 
     print(f"\n--- Execução {i + 1} ---")
-    print(f"Precisa de mais informação? {resultado}")
+    print(f"Precisa de mais informação? {not resultado.informacao_suficiente}")

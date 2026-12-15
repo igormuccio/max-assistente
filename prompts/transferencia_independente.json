@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6-luna",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "classificar",
+        "strict": true,
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "solicita_atendimento_humano": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "solicita_atendimento_humano"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": {
+    "type": "function",
+    "function": {
+      "name": "classificar"
+    }
+  },
+  "parallel_tool_calls": false
+}

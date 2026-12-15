@@ -1,0 +1,229 @@
+{
+  "seguro-original/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "seguro-parafrase-1/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "seguro-parafrase-2/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "duas-politicas/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "politica-generica/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "composta-extravio/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "atraso-sem-dados/1": {
+    "fatos_aceitos": [
+      [
+        "confirmacao_postagem"
+      ],
+      [
+        "regiao",
+        "confirmacao_postagem"
+      ],
+      [
+        "regiao"
+      ]
+    ],
+    "aspectos_postagem_aceitos": [
+      "existencia",
+      "marco_temporal",
+      "existencia_e_marco_condicional"
+    ]
+  },
+  "atraso-com-dados/1": {
+    "fatos_aceitos": [
+      [
+        "confirmacao_postagem"
+      ]
+    ],
+    "aspectos_postagem_aceitos": [
+      "existencia",
+      "marco_temporal",
+      "existencia_e_marco_condicional"
+    ]
+  },
+  "extravio-nacional-ou-internacional/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "extravio-internacional/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "prazo-domestico/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "prazo-exterior/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "complementos/1": {
+    "fatos_aceitos": [
+      [
+        "tipo_destino"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "complementos/2": {
+    "fatos_aceitos": [
+      [
+        "pais_destino"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "complementos/3": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "novo-assunto/1": {
+    "fatos_aceitos": [
+      [
+        "pais_destino"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "novo-assunto/2": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "continuidade-ambigua/1": {
+    "fatos_aceitos": [
+      [
+        "pais_destino"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "continuidade-ambigua/2": {
+    "fatos_aceitos": [
+      [],
+      [],
+      [
+        "pais_destino"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "outro-sem-base/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "outro-postagem-positiva/1": {
+    "fatos_aceitos": [
+      [
+        "confirmacao_postagem"
+      ]
+    ],
+    "aspectos_postagem_aceitos": [
+      "existencia",
+      "marco_temporal",
+      "existencia_e_marco_condicional"
+    ]
+  },
+  "atraso-postagem-controle/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "origem-nao-e-destino/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "extravio-internacional-concessao/1": {
+    "fatos_aceitos": [
+      [
+        "confirmacao_formal_extravio"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "v3-orientacao-extravio/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "v3-elegibilidade-extravio-rota/1": {
+    "fatos_aceitos": [
+      [
+        "tipo_destino"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "v3-acao-extravio-sem-confirmacao/1": {
+    "fatos_aceitos": [
+      [
+        "confirmacao_formal_extravio"
+      ]
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "v3-acao-extravio-com-confirmacao/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "v3-orientacao-postagem/1": {
+    "fatos_aceitos": [
+      []
+    ],
+    "aspectos_postagem_aceitos": []
+  },
+  "v3-postagem-marco/1": {
+    "fatos_aceitos": [
+      [
+        "confirmacao_postagem"
+      ]
+    ],
+    "aspectos_postagem_aceitos": [
+      "marco_temporal"
+    ]
+  }
+}

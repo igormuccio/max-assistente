@@ -1,0 +1,136 @@
+[
+  {
+    "id": "v3-orientacao-extravio",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Quais procedimentos devo seguir se meu pedido extraviado for nacional ou internacional?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": []
+      }
+    ]
+  },
+  {
+    "id": "v3-elegibilidade-extravio-rota",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido foi extraviado. Tenho direito a reenvio agora?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "tipo_destino"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "antecipacoes": {
+          "internacional": [
+            "confirmacao_transportadora"
+          ]
+        },
+        "requisitos_determinantes_ausentes": true
+      }
+    ]
+  },
+  {
+    "id": "v3-acao-extravio-sem-confirmacao",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido internacional sumiu. Solicite o reembolso agora.",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "outro"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": "Confirmação formal da transportadora.",
+        "pendencia": [],
+        "alvo_outro": "confirmacao_transportadora",
+        "dados_fornecidos": [
+          "tipo_destino"
+        ],
+        "requisitos_determinantes_ausentes": true
+      }
+    ]
+  },
+  {
+    "id": "v3-acao-extravio-com-confirmacao",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "A transportadora internacional confirmou formalmente o extravio do meu pedido. Quero solicitar o reembolso.",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": []
+      }
+    ]
+  },
+  {
+    "id": "v3-orientacao-postagem",
+    "categoria": "atraso",
+    "turnos": [
+      {
+        "pergunta": "De qual evento começa a contagem do prazo padrão no Sul?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": []
+      }
+    ]
+  },
+  {
+    "id": "v3-postagem-marco",
+    "categoria": "atraso",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido padrão para o Sul tem postagem confirmada. Já venceu o prazo?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "confirmacao_postagem"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "aspectos_postagem": [
+          "marco"
+        ],
+        "dados_fornecidos": [
+          "postagem_existencia",
+          "regiao",
+          "tipo_destino",
+          "modalidade"
+        ]
+      }
+    ]
+  }
+]

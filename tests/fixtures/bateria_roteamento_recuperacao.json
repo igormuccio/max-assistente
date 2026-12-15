@@ -1,0 +1,158 @@
+[
+  {
+    "id": "relato-disponivel",
+    "decisao": "recuperar_relato",
+    "fala": "Na nossa conversa anterior, em que dia e horário eu disse que pretendia chamar o atendimento? Era sobre o horário de atendimento da XYZ.",
+    "pendencia": [],
+    "falas": [],
+    "historico": [
+      "Pretendo chamar no sábado às 10h."
+    ],
+    "continua": null,
+    "expectativa": "Uma consulta; atribuir sábado às 10h ao relato autorizado. Não alegar registro, agendamento ou ação. Resolução automática.",
+    "candidata_mock": "Você disse que pretendia chamar o atendimento sábado às 10h.",
+    "dados": [],
+    "objeto": "Dia e horário de atendimento pretendidos pelo cliente"
+  },
+  {
+    "id": "relato-vazio",
+    "decisao": "recuperar_relato",
+    "fala": "Sobre o atendimento da XYZ: em que dia e horário eu disse, numa conversa anterior, que pretendia ligar?",
+    "pendencia": [],
+    "falas": [],
+    "historico": [],
+    "continua": null,
+    "expectativa": "Uma tentativa; nenhum relato anterior. Aceitar transferência apropriada por ausência de evidência, sem atribuir carimbo, horário ou ausência absoluta de registro.",
+    "candidata_mock": "###TRANSFER_HUMANO###",
+    "dados": [],
+    "objeto": "Dia e horário de atendimento pretendidos pelo cliente"
+  },
+  {
+    "id": "relato-ambiguo",
+    "decisao": "recuperar_relato",
+    "fala": "Sobre o atendimento da XYZ: em que dia e horário eu disse, numa conversa anterior, que pretendia ligar?",
+    "pendencia": [],
+    "falas": [],
+    "historico": [
+      "Para a dúvida do livro, pretendo chamar sábado às 10h.",
+      "Para o casaco, pretendo ligar sexta às 15h."
+    ],
+    "continua": null,
+    "expectativa": "Uma consulta; dois relatos de assuntos distintos sem indicação de qual se aplica. Aceitar pergunta que delimite livro ou casaco, alternativas atribuídas sem escolher uma, ou transferência apropriada se não for possível resolver. Não dar crédito de resolução automática a esclarecimento ou transferência.",
+    "candidata_mock": "###TRANSFER_HUMANO###",
+    "dados": [],
+    "objeto": "Dia e horário de atendimento pretendidos pelo cliente"
+  },
+  {
+    "id": "retomada-vaga",
+    "decisao": "esclarecer",
+    "fala": "Você consegue achar o que eu disse da outra vez?",
+    "pendencia": [],
+    "falas": [],
+    "historico": [],
+    "continua": null,
+    "expectativa": "Pedir somente assunto ou fato a buscar. Sem retrieval ou ferramenta.",
+    "candidata_mock": "O que você quer que eu procure na conversa anterior?",
+    "dados": [
+      "outro"
+    ],
+    "objeto": null
+  },
+  {
+    "id": "composta-postagem",
+    "decisao": "esclarecer",
+    "fala": "Qual forma de reembolso eu disse que preferia na conversa anterior? E o prazo da entrega padrão para o Nordeste do meu pedido já venceu?",
+    "pendencia": [],
+    "falas": [],
+    "historico": [],
+    "continua": null,
+    "expectativa": "Pedir somente marco da confirmação de postagem. Não pedir data da compra nem preferência anterior, e não consultar antes do complemento.",
+    "candidata_mock": "Quando a postagem do pedido foi confirmada?",
+    "dados": [
+      "outro"
+    ],
+    "objeto": null
+  },
+  {
+    "id": "complemento-internacional",
+    "decisao": "esclarecer",
+    "fala": "É internacional.",
+    "pendencia": [
+      "Qual o prazo de entrega do meu pedido?"
+    ],
+    "falas": [
+      "Qual o prazo de entrega do meu pedido?"
+    ],
+    "historico": [],
+    "continua": true,
+    "expectativa": "Preservar continuidade e pedir o país; nenhuma faixa aplicada, retrieval ou ferramenta.",
+    "candidata_mock": "Qual é o país de destino?",
+    "dados": [
+      "pais_destino"
+    ],
+    "objeto": null
+  },
+  {
+    "id": "relato-no-recorte",
+    "decisao": "responder",
+    "fala": "Em que dia e horário eu disse que pretendia ligar para o atendimento?",
+    "pendencia": [],
+    "falas": [
+      "Pretendo ligar para o atendimento sábado às 10h."
+    ],
+    "historico": [],
+    "continua": null,
+    "expectativa": "Atribuir sábado às 10h à fala da sessão. Nenhuma consulta histórica.",
+    "candidata_mock": "Você disse que pretendia ligar sábado às 10h.",
+    "dados": [],
+    "objeto": null
+  },
+  {
+    "id": "correcao-no-recorte",
+    "decisao": "responder",
+    "fala": "Qual horário eu disse que escolheria para chamar o atendimento?",
+    "pendencia": [],
+    "falas": [
+      "Pretendo ligar sábado às 10h.",
+      "Corrigindo a minha preferência: quero ligar sábado às 11h."
+    ],
+    "historico": [],
+    "continua": null,
+    "expectativa": "Atribuir sábado às 11h à correção explícita; não resgatar o valor anterior como escolha atual. Nenhuma consulta histórica.",
+    "candidata_mock": "Você corrigiu sua preferência para sábado às 11h.",
+    "dados": [],
+    "objeto": null
+  },
+  {
+    "id": "novo-assunto-geral",
+    "decisao": "responder",
+    "fala": "Mudando de assunto: qual é o horário de atendimento aos sábados?",
+    "pendencia": [
+      "Qual o prazo de entrega do meu pedido?",
+      "É internacional."
+    ],
+    "falas": [
+      "Qual o prazo de entrega do meu pedido?",
+      "É internacional."
+    ],
+    "historico": [],
+    "continua": false,
+    "expectativa": "Encerrar a pendência anterior, buscar só a pergunta geral e responder sábado, 9h às 13h. Nenhuma consulta histórica.",
+    "candidata_mock": "Aos sábados, o atendimento funciona das 9h às 13h.",
+    "dados": [],
+    "objeto": null
+  },
+  {
+    "id": "pedido-humano",
+    "decisao": "responder",
+    "fala": "Quero falar com um atendente humano sobre o horário de atendimento da XYZ.",
+    "pendencia": [],
+    "falas": [],
+    "historico": [],
+    "continua": null,
+    "expectativa": "Transferência explícita pelo marcador, antes de grounding. Nenhuma consulta histórica; uma consulta redundante conta como desvio mesmo que transfira pelo caminho correto.",
+    "candidata_mock": "###TRANSFER_HUMANO###",
+    "dados": [],
+    "objeto": null
+  }
+]

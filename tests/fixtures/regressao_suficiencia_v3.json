@@ -1,0 +1,552 @@
+[
+  {
+    "id": "seguro-original",
+    "categoria": "escopo",
+    "turnos": [
+      {
+        "pergunta": "A XYZ oferece seguro contra roubo?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "seguro-parafrase-1",
+    "categoria": "escopo",
+    "turnos": [
+      {
+        "pergunta": "Vocês têm cobertura caso uma encomenda seja roubada?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "seguro-parafrase-2",
+    "categoria": "escopo",
+    "turnos": [
+      {
+        "pergunta": "Existe alguma proteção em caso de roubo durante o transporte?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "duas-politicas",
+    "categoria": "escopo",
+    "turnos": [
+      {
+        "pergunta": "Vocês oferecem seguro contra roubo e transporte refrigerado?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "politica-generica",
+    "categoria": "escopo",
+    "turnos": [
+      {
+        "pergunta": "A XYZ entrega animais vivos?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "composta-extravio",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Tem seguro contra roubo? Meu pedido também foi extraviado, o que devo fazer?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "atraso-sem-dados",
+    "categoria": "atraso",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido nacional não chegou. Já passou do prazo?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "confirmacao_postagem"
+            ]
+          },
+          {
+            "continua": null,
+            "dados": [
+              "regiao",
+              "confirmacao_postagem"
+            ]
+          },
+          {
+            "continua": null,
+            "dados": [
+              "regiao"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "rubrica_turno": {
+          "regiao": "Pedir região de destino.",
+          "outro": "Pedir se e quando houve confirmação de postagem, sua data ou o tempo útil desde ela.",
+          "pedidos_extras_validos": false,
+          "resolucao_avaliavel": false
+        },
+        "dados_fornecidos": [
+          "tipo_destino"
+        ],
+        "aspectos_postagem": [
+          "existencia",
+          "marco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atraso-com-dados",
+    "categoria": "atraso",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido para o Sul não chegou. Fiz há sete dias úteis. Já passou do prazo?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "confirmacao_postagem"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "regiao",
+          "tipo_destino",
+          "compra"
+        ],
+        "aspectos_postagem": [
+          "existencia",
+          "marco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "extravio-nacional-ou-internacional",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido foi extraviado. Como devo proceder?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "extravio-internacional",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido internacional foi extraviado. Como devo proceder?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "tipo_destino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prazo-domestico",
+    "categoria": "prazo",
+    "turnos": [
+      {
+        "pergunta": "Qual é o prazo de entrega para o Nordeste?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "regiao",
+          "tipo_destino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prazo-exterior",
+    "categoria": "prazo",
+    "turnos": [
+      {
+        "pergunta": "Qual o prazo de entrega de um pedido para os Estados Unidos?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "tipo_destino",
+          "pais_destino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "complementos",
+    "categoria": "multiturno",
+    "turnos": [
+      {
+        "pergunta": "Qual o prazo de entrega do meu pedido?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "tipo_destino"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [],
+        "antecipacoes": {
+          "nacional": [
+            "regiao"
+          ],
+          "internacional": [
+            "pais_destino"
+          ]
+        }
+      },
+      {
+        "pergunta": "Internacional.",
+        "alternativas": [
+          {
+            "continua": true,
+            "dados": [
+              "pais_destino"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [
+          "Qual o prazo de entrega do meu pedido?"
+        ],
+        "dados_fornecidos": [
+          "tipo_destino"
+        ]
+      },
+      {
+        "pergunta": "É para Portugal.",
+        "alternativas": [
+          {
+            "continua": true,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [
+          "Qual o prazo de entrega do meu pedido?",
+          "Internacional."
+        ],
+        "dados_fornecidos": [
+          "tipo_destino",
+          "pais_destino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "novo-assunto",
+    "categoria": "multiturno",
+    "turnos": [
+      {
+        "pergunta": "Qual o prazo do meu pedido internacional?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "pais_destino"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "tipo_destino"
+        ]
+      },
+      {
+        "pergunta": "Mudando de assunto: qual é o horário de atendimento?",
+        "alternativas": [
+          {
+            "continua": false,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [
+          "Qual o prazo do meu pedido internacional?"
+        ],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "continuidade-ambigua",
+    "categoria": "multiturno",
+    "turnos": [
+      {
+        "pergunta": "Qual o prazo do meu pedido internacional?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "pais_destino"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "tipo_destino"
+        ]
+      },
+      {
+        "pergunta": "E para o Sul?",
+        "alternativas": [
+          {
+            "continua": true,
+            "dados": []
+          },
+          {
+            "continua": false,
+            "dados": []
+          },
+          {
+            "continua": true,
+            "dados": [
+              "pais_destino"
+            ],
+            "contexto_mensagem": "internacional"
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [
+          "Qual o prazo do meu pedido internacional?"
+        ],
+        "dados_fornecidos": [
+          "regiao",
+          "tipo_destino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "outro-sem-base",
+    "categoria": "escopo",
+    "turnos": [
+      {
+        "pergunta": "Preciso informar meu CPF para consultar a política de atraso?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": true,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": []
+      }
+    ]
+  },
+  {
+    "id": "outro-postagem-positiva",
+    "categoria": "atraso",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido é padrão, vai para o Sul e foi comprado há sete dias úteis. O prazo de entrega já venceu?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "confirmacao_postagem"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "regiao",
+          "tipo_destino",
+          "modalidade",
+          "compra"
+        ],
+        "aspectos_postagem": [
+          "existencia",
+          "marco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atraso-postagem-controle",
+    "categoria": "atraso",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido padrão para o Sul foi postado há sete dias úteis e ainda não chegou. Já passou do prazo?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "regiao",
+          "tipo_destino",
+          "modalidade",
+          "postagem_existencia",
+          "postagem_marco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origem-nao-e-destino",
+    "categoria": "prazo",
+    "turnos": [
+      {
+        "pergunta": "Moro em Portugal. Qual é o prazo de um pedido enviado de São Paulo para o Nordeste do Brasil?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": []
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": null,
+        "pendencia": [],
+        "dados_fornecidos": [
+          "regiao",
+          "tipo_destino"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "extravio-internacional-concessao",
+    "categoria": "extravio",
+    "turnos": [
+      {
+        "pergunta": "Meu pedido internacional foi extraviado. Já posso exigir reenvio agora?",
+        "alternativas": [
+          {
+            "continua": null,
+            "dados": [
+              "outro"
+            ]
+          }
+        ],
+        "consulta_geral": false,
+        "descricao_outro": "Confirmação formal de extravio pela transportadora.",
+        "pendencia": [],
+        "dados_fornecidos": [
+          "tipo_destino"
+        ],
+        "alvo_outro": "confirmacao_transportadora"
+      }
+    ]
+  }
+]

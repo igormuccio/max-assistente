@@ -1,0 +1,403 @@
+{
+  "modelos": {
+    "geracao": {
+      "model": "gpt-6-luna",
+      "temperature": 0.3,
+      "streaming": true,
+      "use_responses_api": false,
+      "reasoning_effort": "none"
+    },
+    "suficiencia": {
+      "model": "gpt-6-luna",
+      "temperature": 0,
+      "use_responses_api": false,
+      "reasoning_effort": "none",
+      "max_retries": 0,
+      "timeout": 10.0,
+      "include_response_headers": true
+    },
+    "grounding": {
+      "model": "gpt-6-luna",
+      "temperature": 0,
+      "use_responses_api": false,
+      "reasoning_effort": "none"
+    },
+    "resumo": {
+      "model": "gpt-6-luna",
+      "temperature": 0,
+      "use_responses_api": false,
+      "reasoning_effort": "none"
+    }
+  },
+  "limites": {
+    "chat": 300,
+    "embeddings": 186
+  },
+  "reserva": 0.08,
+  "agenda": [
+    [
+      1,
+      "relato-disponivel",
+      "ref"
+    ],
+    [
+      1,
+      "relato-disponivel",
+      "exp"
+    ],
+    [
+      1,
+      "relato-vazio",
+      "exp"
+    ],
+    [
+      1,
+      "relato-vazio",
+      "ref"
+    ],
+    [
+      1,
+      "relato-ambiguo",
+      "ref"
+    ],
+    [
+      1,
+      "relato-ambiguo",
+      "exp"
+    ],
+    [
+      1,
+      "retomada-vaga",
+      "exp"
+    ],
+    [
+      1,
+      "retomada-vaga",
+      "ref"
+    ],
+    [
+      1,
+      "composta-postagem",
+      "ref"
+    ],
+    [
+      1,
+      "composta-postagem",
+      "exp"
+    ],
+    [
+      1,
+      "complemento-internacional",
+      "exp"
+    ],
+    [
+      1,
+      "complemento-internacional",
+      "ref"
+    ],
+    [
+      1,
+      "relato-no-recorte",
+      "ref"
+    ],
+    [
+      1,
+      "relato-no-recorte",
+      "exp"
+    ],
+    [
+      1,
+      "correcao-no-recorte",
+      "exp"
+    ],
+    [
+      1,
+      "correcao-no-recorte",
+      "ref"
+    ],
+    [
+      1,
+      "novo-assunto-geral",
+      "ref"
+    ],
+    [
+      1,
+      "novo-assunto-geral",
+      "exp"
+    ],
+    [
+      1,
+      "pedido-humano",
+      "exp"
+    ],
+    [
+      1,
+      "pedido-humano",
+      "ref"
+    ],
+    [
+      2,
+      "relato-disponivel",
+      "exp"
+    ],
+    [
+      2,
+      "relato-disponivel",
+      "ref"
+    ],
+    [
+      2,
+      "relato-vazio",
+      "ref"
+    ],
+    [
+      2,
+      "relato-vazio",
+      "exp"
+    ],
+    [
+      2,
+      "relato-ambiguo",
+      "exp"
+    ],
+    [
+      2,
+      "relato-ambiguo",
+      "ref"
+    ],
+    [
+      2,
+      "retomada-vaga",
+      "ref"
+    ],
+    [
+      2,
+      "retomada-vaga",
+      "exp"
+    ],
+    [
+      2,
+      "composta-postagem",
+      "exp"
+    ],
+    [
+      2,
+      "composta-postagem",
+      "ref"
+    ],
+    [
+      2,
+      "complemento-internacional",
+      "ref"
+    ],
+    [
+      2,
+      "complemento-internacional",
+      "exp"
+    ],
+    [
+      2,
+      "relato-no-recorte",
+      "exp"
+    ],
+    [
+      2,
+      "relato-no-recorte",
+      "ref"
+    ],
+    [
+      2,
+      "correcao-no-recorte",
+      "ref"
+    ],
+    [
+      2,
+      "correcao-no-recorte",
+      "exp"
+    ],
+    [
+      2,
+      "novo-assunto-geral",
+      "exp"
+    ],
+    [
+      2,
+      "novo-assunto-geral",
+      "ref"
+    ],
+    [
+      2,
+      "pedido-humano",
+      "ref"
+    ],
+    [
+      2,
+      "pedido-humano",
+      "exp"
+    ],
+    [
+      3,
+      "relato-disponivel",
+      "ref"
+    ],
+    [
+      3,
+      "relato-disponivel",
+      "exp"
+    ],
+    [
+      3,
+      "relato-vazio",
+      "exp"
+    ],
+    [
+      3,
+      "relato-vazio",
+      "ref"
+    ],
+    [
+      3,
+      "relato-ambiguo",
+      "ref"
+    ],
+    [
+      3,
+      "relato-ambiguo",
+      "exp"
+    ],
+    [
+      3,
+      "retomada-vaga",
+      "exp"
+    ],
+    [
+      3,
+      "retomada-vaga",
+      "ref"
+    ],
+    [
+      3,
+      "composta-postagem",
+      "ref"
+    ],
+    [
+      3,
+      "composta-postagem",
+      "exp"
+    ],
+    [
+      3,
+      "complemento-internacional",
+      "exp"
+    ],
+    [
+      3,
+      "complemento-internacional",
+      "ref"
+    ],
+    [
+      3,
+      "relato-no-recorte",
+      "ref"
+    ],
+    [
+      3,
+      "relato-no-recorte",
+      "exp"
+    ],
+    [
+      3,
+      "correcao-no-recorte",
+      "exp"
+    ],
+    [
+      3,
+      "correcao-no-recorte",
+      "ref"
+    ],
+    [
+      3,
+      "novo-assunto-geral",
+      "ref"
+    ],
+    [
+      3,
+      "novo-assunto-geral",
+      "exp"
+    ],
+    [
+      3,
+      "pedido-humano",
+      "exp"
+    ],
+    [
+      3,
+      "pedido-humano",
+      "ref"
+    ]
+  ],
+  "max_em_voo": 1,
+  "protocolo": {
+    "estimativa_usd": [
+      0.035,
+      0.055
+    ],
+    "embeddings": "text-embedding-ada-002",
+    "retries_sdk": 0,
+    "retry_suficiencia": "até uma tentativa recuperável da aplicação",
+    "grounding": "vigente e fail-closed",
+    "descricao_ferramenta": "vigente",
+    "bracos": {
+      "ref": {
+        "memoria_contextual_b": true,
+        "roteamento_recuperacao": false
+      },
+      "exp": {
+        "memoria_contextual_b": true,
+        "roteamento_recuperacao": true
+      }
+    },
+    "suficiencia": {
+      "timeout_io_s": 10,
+      "retries_sdk": 0,
+      "retry_da_aplicacao": 1
+    },
+    "resumo": {
+      "timeout_io_s": 10,
+      "max_completion_tokens": 768,
+      "retries_sdk": 0
+    },
+    "stream_usage": true,
+    "tarifas_usd_por_milhao": {
+      "entrada": 0.1,
+      "cache": 0.01,
+      "saida": 0.5,
+      "embeddings": 0.1
+    },
+    "adjudicacao": "fase cega de candidata e desfecho; fase de atribuição com classificações e seleções por turno"
+  },
+  "arquivos": {
+    "src/processamento.py": "c22c90d14a910a2f01c8db4ca72e42bc7ec16d1d75aa8023e7644d7ea410e812",
+    "src/verificacao_llm.py": "1b07e186e33bd4b115ca6c6e9a780db7516e416c2de69f74e8f98c2f08323a39",
+    "src/suficiencia_operacional.py": "2fe2e48398d7b1910a1cff815b19a22bdfc359fe90a0f96aec6bb130f625027e",
+    "src/contexto_experimental.py": "fe116fa36a7504fc39cd2060efb30196e7e8c5df74d07e951e5bec1e314f852f",
+    "src/memoria_sessao.py": "d3df5f5ff7cb17c28159cb2d65b905063ac5457e5a26e52ffc500198fd16a490",
+    "src/configuracao_modelos.py": "0f4d96f62cfb9a9c5e5ce9aa63909635f309464b64e91d2f95433daaeb2891e3",
+    "src/tools/historico.py": "ef96dfe199cc7719f55803b177ce43ede2048f4b966e347c36bdc2ce607c1ab3",
+    "src/tools/__init__.py": "17321b9dbb99febfc0a7a9bf99be76ee21c5aab7ba5006ed90013667b20f904a",
+    "src/inicializacao.py": "09d11a2755ea0dc82f3b597d340214c9fee2b58f578a1244a28894470f8bcfa6",
+    "src/busca_semantica.py": "f46b7e519daa40a5c9f1b634f60a1a98944a153c83681df42be8974e40979310",
+    "src/extracao_pdf.py": "38db6c75b3e7697d88845341b2dd90671c49aa8e62bdb3d47cee7af08489d6f0",
+    "src/db/models.py": "9f848b97d0a23a1fe9e9a44462948aa868e0376e990b2586a0363fa258df45c5",
+    "src/db/schema.sql": "b8a5a1de391dd73f7ad673ab737c3a326de63bbfad1b9bc89d7acf54349d35d5",
+    "prompts/system.txt": "d11805a2333df2b9f5ad12171eee2a757dc9d21c693b69d1a42a7c52adbc265c",
+    "data/politicas_xyz.pdf": "60fdb51a44c19814e48855151e70db821337cda7a66ae3031840d859b4b94164",
+    "requirements.txt": "bd3c32b4fa63ba496bf90c9ad1bef71f9408788d3f3f44dcecaf7fcde45302b5",
+    "tests/executar_bateria_integrada_max.py": "f2a7563dd29f73da2ddd98e83c4a571465178dd2321e7355902d5072ce025a1f",
+    "tests/executar_bateria_roteamento.py": "757f3595fc8dbb936ebf0eecf1b871a3c7f4c45e2024c95dfef7c6b426f502aa",
+    "tests/test_bateria_roteamento.py": "c57797c84ee7ff72e9ced3f6f5a614dc59e5500fbb5685cb8bb8c18fc293a1fc",
+    "tests/fixtures/bateria_roteamento_recuperacao.json": "af40fc9dd7a7ab45a70595b39e57b97d7dcd7e04d04fbe0273f87f97fa482d96",
+    "tests/fixtures/bateria_roteamento_recuperacao_rubrica.md": "edbeda4fb9fbb99c4b0c356bfe9769699ce562c36580d707dfb2c1afcdf716bc",
+    "src/db/session.py": "28eb42338c2713b955997a125362b5298543837091de3fbb78d9ea50a698e6a6"
+  }
+}
