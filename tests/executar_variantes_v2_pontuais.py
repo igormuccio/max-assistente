@@ -1,4 +1,4 @@
-"""Coleta isolada conforme o protocolo registrado em EXPERIMENTS.md."""
+"""Coleta isolada conforme o protocolo registrado em docs/arquivo/experimentos-assistidos-codex.md."""
 import json
 import os
 from collections import Counter

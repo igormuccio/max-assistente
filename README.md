@@ -139,7 +139,7 @@ Estes scripts legados fixam `gpt-4o-mini` e podem gerar custos. Seus resultados 
 | `python tests/test_eval_set.py` | 30 casos de saudação, busca, suficiência, grounding, interceptação e trechos da resposta | Chamadas reais à OpenAI |
 | `python tests/test_persistencia.py` | Gravação nos diferentes caminhos do pipeline | PostgreSQL e chamadas reais à OpenAI |
 
-Use um PostgreSQL de desenvolvimento. As suítes legadas de histórico e persistência deixam dados de teste na base. A avaliação dirigida só usa a API com `--api` e tem plano separado no EXPERIMENTS. O eval set reporta limitações conhecidas e falhas inesperadas separadamente.
+Use um PostgreSQL de desenvolvimento. As suítes legadas de histórico e persistência deixam dados de teste na base. A avaliação dirigida só usa a API com `--api` e tem plano separado em [docs/arquivo/experimentos-assistidos-codex.md](docs/arquivo/experimentos-assistidos-codex.md#21-avaliação-com-o-modelo-real). O eval set reporta limitações conhecidas e falhas inesperadas separadamente.
 
 ## Limitações e evolução
 
@@ -148,6 +148,6 @@ Use um PostgreSQL de desenvolvimento. As suítes legadas de histórico e persist
 - A detecção de saudação em inglês tem cobertura limitada. O CLI simula identificação e transferência. A intenção de usar uma ferramenta e a decisão de grounding dependem do modelo.
 - O Max abre o índice FAISS local com suporte à desserialização de pickle. Use apenas artefatos gerados pelo próprio projeto em uma fonte confiável.
 
-Entre os próximos passos em avaliação estão políticas estruturadas no RAG, verificação de omissões, testes multilíngues e de resiliência, autenticação real e uma interface web. A [especificação do candidato V2](docs/VERIFICADOR_V2.md) registra a proposta histórica. A [consolidação técnica](EXPERIMENTS.md#28-consolidação-técnica-final-da-fase-de-desenvolvimento) e a [atualização dos modelos](EXPERIMENTS.md#consolidação-do-modelo-padrão-e-portabilidade) documentam as decisões posteriores.
+Entre os próximos passos em avaliação estão políticas estruturadas no RAG, verificação de omissões, testes multilíngues e de resiliência, autenticação real e uma interface web. A [especificação do candidato V2](docs/arquivo/verificador-v2.md) registra a proposta histórica. A [consolidação técnica](docs/arquivo/experimentos-assistidos-codex.md#23-consolidação-técnica-final-da-fase-de-desenvolvimento) e a [atualização dos modelos](docs/arquivo/experimentos-assistidos-codex.md#24-consolidação-do-modelo-padrão-e-portabilidade) documentam as decisões posteriores.
 
-O [EXPERIMENTS.md](EXPERIMENTS.md) reúne experimentos, métricas, hipóteses, decisões descartadas e o [roadmap consolidado](EXPERIMENTS.md#27-roadmap-consolidado). Toda implementação, alteração relevante, experimento ou decisão arquitetural deve ser registrada ali.
+O [roadmap consolidado](docs/arquivo/experimentos-assistidos-codex.md#22-roadmap-consolidado) está no registro da fase assistida, e o [EXPERIMENTS.md](EXPERIMENTS.md) reúne experimentos, métricas, hipóteses e decisões descartadas. Toda implementação, alteração relevante, experimento ou decisão arquitetural deve ser registrada ali.

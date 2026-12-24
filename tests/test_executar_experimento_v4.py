@@ -42,7 +42,7 @@ def mock_resposta(payload, *, ambiguo=False, truncada=False, entrada=800):
 
 class TestColetaV4(unittest.TestCase):
     def test_prompt_literal(self):
-        doc = Path('EXPERIMENTS.md').read_text().split('##### V4-proposta —', 1)[1]
+        doc = Path('docs/arquivo/experimentos-assistidos-codex.md').read_text().split('### 6.7 V4-proposta —', 1)[1]
         aprovado = doc.split('```text\n', 1)[1].split('\n```', 1)[0]
         self.assertEqual(PROMPT.read_text().removesuffix('\n'), aprovado)
         self.assertEqual(len(aprovado), 2749)
