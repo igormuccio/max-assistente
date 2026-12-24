@@ -35,7 +35,7 @@ Este documento registra uma investigação prática sobre os parâmetros centrai
 - [24. Memória de sessão: resumo progressivo para conter o crescimento ilimitado de `messages`](#24-memória-de-sessão-resumo-progressivo-para-conter-o-crescimento-ilimitado-de-messages)
 - [25. Structured output: implementação, investigação de instabilidade e reversão](#25-structured-output-implementação-investigação-de-instabilidade-e-reversão)
 - [26. MCP: experimento isolado, decisão de não adotar e orçamento de caracteres para o histórico entre sessões](#26-mcp-experimento-isolado-decisão-de-não-adotar-e-orçamento-de-caracteres-para-o-histórico-entre-sessões)
-- [Fase assistida (novembro e dezembro de 2026)](#fase-assistida-novembro-e-dezembro-de-2026)
+- [27. Fase assistida (novembro e dezembro de 2026)](#27-fase-assistida-novembro-e-dezembro-de-2026)
 
 ## 1. Por que RAG neste projeto
 
@@ -1596,7 +1596,7 @@ Pontos de design:
 - Os testes de `test_historico.py` deixam clientes de teste acumulando no `max_db` a cada execução; vale prever uma limpeza ao separar os ambientes de teste e produção.
 - Próxima fase do roadmap: deploy.
 
-## Fase assistida (novembro e dezembro de 2026)
+## 27. Fase assistida (novembro e dezembro de 2026)
 
 Entre novembro e dezembro de 2026, conduzi uma fase de experimentos com assistência do Codex (OpenAI). As decisões foram minhas, mas a implementação, a execução dos testes e a documentação detalhada foram feitas pelo agente, com participação limitada minha. Por isso, o registro dessa fase fica em um documento separado. Abaixo estão as decisões que adotei, no nível em que consigo explicá-las.
 
